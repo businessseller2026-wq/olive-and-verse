@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { PageBanner, Cover } from '@/components/bits';
-import { SERIES, TITLES } from '@/data/products';
+import { SERIES, VISIBLE_TITLES as TITLES } from '@/data/products';
 
 export const metadata = { title: 'Journals & Books', description: 'Bible study journals as 6 x 9 paperbacks on Amazon and as printables.' };
 

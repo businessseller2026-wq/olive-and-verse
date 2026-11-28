@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Divider, Cover, SignupBand, PSALM_119_105 } from '@/components/bits';
-import { TITLES } from '@/data/products';
+import { VISIBLE_TITLES as TITLES } from '@/data/products';
 import { getAllPosts, formatDate } from '@/lib/posts';
 import { SITE } from '@/lib/site';
 

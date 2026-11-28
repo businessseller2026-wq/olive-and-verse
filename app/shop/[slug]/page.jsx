@@ -11,7 +11,7 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = getSellable(slug);
   if (!p) return {};
-  return { title: `${p.name} (Printable)`, description: p.summary };
+  return { title: `${p.name} (Printable)`, description: p.summary, ...(p.hidden ? { robots: { index: false } } : {}) };
 }
 
 export default async function ProductPage({ params }) {

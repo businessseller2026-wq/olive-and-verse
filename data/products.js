@@ -28,6 +28,7 @@ const title = (o) => ({
   printable: true,
   paperback: true,
   featured: false,
+  hidden: false,
   summary: '',
   inside: '[Page count] pages.',
   files: { personal: [], group: [] },
@@ -60,6 +61,11 @@ export const TITLES = [
     summary: 'Simple Bible journal pages for kids.' }),
   title({ slug: 'teens-bible-journal', name: 'Teens Bible Journal', series: 'more', audience: ['Kids & Teens'],
     summary: 'Bible journal pages for teens.' }),
+  // Hidden $1 item for testing checkout. Not shown in the shop, books or sitemap.
+  // Delete this entry (or set price: null) once testing is done.
+  title({ slug: 'test-checkout', name: 'Test Checkout Item', series: 'more', audience: ['Everyone'], hidden: true, paperback: false,
+    price: 100, groupPrice: 200, summary: 'Hidden test item for checking checkout and downloads.', inside: 'One test PDF.',
+    files: { personal: ['test/test-download.pdf'], group: ['test/test-download.pdf'] } }),
   title({ slug: 'couples-devotional', name: 'Couples Devotional', series: 'more', audience: ['Couples'],
     summary: 'Devotional pages to read and pray through together.' }),
 ];
@@ -84,10 +90,17 @@ export function allSellableSlugs() {
   return [...TITLES.filter((t) => t.printable).map((t) => t.slug), ...BUNDLES.map((b) => b.slug)];
 }
 
+export function publicSellableSlugs() {
+  return [...TITLES.filter((t) => t.printable && !t.hidden).map((t) => t.slug), ...BUNDLES.map((b) => b.slug)];
+}
+
+export const VISIBLE_TITLES = TITLES.filter((t) => !t.hidden);
+
 // Cards for the Shop page
 export function shopItems() {
   const items = [];
   for (const t of TITLES) {
+    if (t.hidden) continue;
     if (t.printable) items.push({ key: `${t.slug}-p`, slug: t.slug, name: t.name, type: 'Printable download', series: t.series, audience: t.audience, sub: 'Printable · US Letter + A4', price: t.price, image: t.image, href: `/shop/${t.slug}` });
     if (t.paperback) items.push({ key: `${t.slug}-b`, slug: t.slug, name: t.name, type: 'Paperback (Amazon)', series: t.series, audience: t.audience, sub: '6 x 9 paperback', price: null, image: t.image, href: t.amazonUrl || '/books', external: !!t.amazonUrl });
   }

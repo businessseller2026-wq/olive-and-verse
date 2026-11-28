@@ -1,6 +1,6 @@
 import { SITE } from '@/lib/site';
 import { getAllPosts } from '@/lib/posts';
-import { allSellableSlugs } from '@/data/products';
+import { publicSellableSlugs as allSellableSlugs } from '@/data/products';
 
 export default function sitemap() {
   const base = SITE.url;
