@@ -1,7 +1,8 @@
 import { NextResponse } from 'next/server';
 import { addContact, sendFreebieEmail } from '@/lib/email';
-import { supabaseAdmin, publicFileUrl } from '@/lib/supabase';
-import { FREEBIES } from '@/data/freebies';
+import { supabaseAdmin } from '@/lib/supabase';
+import { getPostPrintables } from '@/lib/posts';
+import { SITE } from '@/lib/site';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -27,7 +28,11 @@ export async function POST(req) {
   } catch (e) {
     console.error('resend contact failed', e?.message);
   }
-  const items = FREEBIES.map((f) => ({ title: f.title, url: f.file ? publicFileUrl('free', f.file) : null }));
+  const abs = (u) => (u.startsWith('http') ? u : `${SITE.url}${u}`);
+  const all = getPostPrintables().map((f) => ({ title: f.title, url: abs(f.url) }));
+  // From a blog post: send that post's printable first, then the rest of the library
+  const requested = typeof body?.printable === 'string' ? all.find((f) => f.url === abs(body.printable)) : null;
+  const items = requested ? [requested, ...all.filter((f) => f !== requested)] : all;
   try {
     await sendFreebieEmail({ to: email, name, items });
   } catch (e) {
