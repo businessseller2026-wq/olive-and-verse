@@ -10,7 +10,7 @@ printableTitle: "7-Day Beginner Bible Study"
 
 ## Begin with Scripture
 
-Two discouraged disciples encounter Jesus on the road to Emmaus. He helps them understand the Scriptures in light of his suffering and glory, showing that individual passages belong to a larger story. Read Luke 24:13–35 slowly, all the way through. Watch how the two travellers move from confusion to recognition, and notice where on the walk that change begins.
+Two discouraged disciples encounter Jesus on the road to Emmaus. He helps them understand the Scriptures in light of his suffering and glory, showing that individual passages belong to a larger story. Read Luke 24:13–35 slowly, all the way through. Watch how the two travelers move from confusion to recognition, and notice where on the walk that change begins.
 
 > And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?
 >

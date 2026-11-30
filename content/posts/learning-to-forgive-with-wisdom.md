@@ -10,22 +10,28 @@ printableTitle: "Forgiveness Reflection Workbook"
 
 ## Begin with Scripture
 
-Paul describes truthful speech, responsible anger, generosity and kindness within a renewed community. Forgiveness belongs alongside these concrete changes in conduct. Read Ephesians 4:25–32 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+Paul describes truthful speech, responsible anger, generosity and kindness within a renewed community. Forgiveness belongs alongside these concrete changes in conduct. Read Ephesians 4:25–32 and list the things Paul tells his readers to put away and the things he tells them to do instead.
+
+> And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ’s sake hath forgiven you.
+>
+> And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.
+>
+> Ephesians 4:32 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Identify resentment you are carrying and a safe next step. Forgiveness need not mean immediate reconciliation, restored trust or remaining in danger. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Identify resentment you are carrying and a safe next step. Forgiveness need not mean immediate reconciliation, restored trust or remaining in danger. Paul ties forgiveness to the forgiveness we have received in Christ. It starts there, not with our feelings.
 
-Ask yourself: Which behaviors does Paul contrast with bitterness? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: Which behaviors does Paul contrast with bitterness? Notice that verse 26 does not forbid anger itself. Paul warns against letting it linger and give the devil a foothold.
 
 ## Read a second passage
 
-Turn to Romans 12:17–21. What does the passage say about revenge and peace? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to Romans 12:17–21. What does the passage say about revenge and peace? Paul says to live peaceably with all “as much as lieth in you.” Peace is not always fully in our hands, but our part is.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+Write down one hurt you are still carrying, in plain words. Next to it, write what forgiving would mean for you this week, such as no longer replaying it or praying for the person. If the situation involves ongoing harm, talk it over with a trusted pastor or counselor before taking any step toward contact.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Lord, you have forgiven me so much. Soften what has grown hard in me. Give me wisdom to forgive without pretending the hurt was small, and to set healthy boundaries where I need them. Amen.

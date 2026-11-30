@@ -11,22 +11,28 @@ product: 31-days-in-proverbs
 
 ## Begin with Scripture
 
-A parent-like teacher urges a learner toward trust, humility and faithful conduct. Proverbs offers wisdom for living rather than a formula that prevents every hardship. Read Proverbs 3:1–12 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+A parent-like teacher urges a learner toward trust, humility and faithful conduct. Proverbs offers wisdom for living rather than a formula that prevents every hardship. Read Proverbs 3:1–12 and notice the pattern: each instruction is followed by a reason.
+
+> Trust in the LORD with all thine heart; and lean not unto thine own understanding.
+>
+> Trust in the LORD with all your heart, and don’t lean on your own understanding.
+>
+> Proverbs 3:5 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Choose one ordinary decision and examine your motives, likely consequences and willingness to receive correction. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Choose one ordinary decision and examine your motives, likely consequences and willingness to receive correction. Proverbs are wise sayings about how life usually works. They help us choose well, but they are not guarantees.
 
-Ask yourself: What contrast is drawn between trusting God and relying on one's own understanding? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: What contrast is drawn between trusting God and relying on one's own understanding? Verse 5 sets trusting the LORD with all your heart against leaning on your own understanding. Think about where you tend to lean.
 
 ## Read a second passage
 
-Turn to Proverbs 15:1–4. How can speech change the direction of a conversation? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to Proverbs 15:1–4. How can speech change the direction of a conversation? Verse 1 says a soft answer turns away wrath. Think of a recent conversation that went badly and how a gentler answer might have changed it.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+Proverbs has 31 chapters, so read the chapter that matches today’s date. Copy one saying that stands out and write down a real situation it applies to. Keep a running list through the week. If you fall behind, skip to today’s chapter rather than catching up.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Lord, I want to trust you with all my heart. When I am tempted to rely on my own understanding, remind me to ask for your wisdom. Guard my words, and make them gentle. Amen.

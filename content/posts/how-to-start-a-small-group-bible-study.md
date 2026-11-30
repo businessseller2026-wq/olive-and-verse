@@ -10,22 +10,28 @@ printableTitle: "Small Group Starter Kit"
 
 ## Begin with Scripture
 
-The writer grounds communal encouragement in confidence through Jesus and calls believers to persevere together. Gathering is linked to love and good works. Read Hebrews 10:19–25 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+The writer grounds communal encouragement in confidence through Jesus and calls believers to persevere together. Gathering is linked to love and good works. Read Hebrews 10:19–25 and notice the three “let us” invitations in verses 22–24.
+
+> Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)
+>
+> Let’s hold fast the confession of our hope without wavering; for he who promised is faithful.
+>
+> Hebrews 10:23 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Choose a short passage, a predictable meeting time and a few open questions. Agree on respectful discussion and confidentiality with appropriate safety exceptions. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Choose a short passage, a predictable meeting time and a few open questions. Agree on respectful discussion and confidentiality with appropriate safety exceptions. A small group does not need an expert. It needs a passage, a few people and a commitment to keep meeting.
 
-Ask yourself: What purposes does the writer give for meeting together? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: What purposes does the writer give for meeting together? The writer connects meeting together with encouraging one another. A group gathers so that its members keep going.
 
 ## Read a second passage
 
-Turn to Acts 17:10–12. How do the Bereans respond to teaching? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to Acts 17:10–12. How do the Bereans respond to teaching? The Bereans received the message eagerly and searched the Scriptures daily to see whether it was true. Good group discussion keeps going back to the text.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+Invite two or three people to meet for four weeks. Pick a short book, such as Philippians, and read one chapter before each meeting. Use the same three questions every time: What does it say? What does it mean? How will we live it? Close each meeting by sharing one prayer request.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Lord, thank you that you are faithful to what you promised. Help us hold fast together and encourage one another toward love and good works. Bless the people you bring to this group. Amen.

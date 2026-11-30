@@ -11,22 +11,28 @@ product: 31-days-in-psalms
 
 ## Begin with Scripture
 
-The poet longs for God while remembering worship and facing distress. Repeated self-address expresses hope without pretending the struggle is over. Read Psalm 42 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+The poet longs for God while remembering worship and facing distress. Repeated self-address expresses hope without pretending the struggle is over. Read Psalm 42 slowly and listen for the refrain that repeats in verses 5 and 11.
+
+> As the hart panteth after the water brooks, so panteth my soul after thee, O God.
+>
+> As the deer pants for the water brooks, so my soul pants after you, God.
+>
+> Psalm 42:1 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Read a psalm slowly and turn its movement into your own prayer. Name the emotion before asking what hope the passage offers. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Read a psalm slowly and turn its movement into your own prayer. Name the emotion before asking what hope the passage offers. The psalms give us words when our own run out. Praying them aloud lets you borrow honest language for joy, grief and longing.
 
-Ask yourself: What memories and repeated phrases shape the poem? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: What memories and repeated phrases shape the poem? The poet remembers going with the crowd to the house of God. Memories of past worship become fuel for present hope.
 
 ## Read a second passage
 
-Turn to Psalm 103:1–14. What reasons for praise does the psalmist remember? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to Psalm 103:1–14. What reasons for praise does the psalmist remember? Psalm 42 longs; Psalm 103 remembers and praises. Praying both shows that faith has room for both.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+Pray through one psalm a day this week. Read it once, then read it again, turning each line into your own words. Mark one line to carry with you through the day. If you need a starting list, try Psalms 23, 27, 34, 46, 62, 91 and 121.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Lord, my soul longs for you like a deer for water. When I feel cast down, help me speak honestly to my own heart and put my hope in you again. Thank you for all your benefits. Amen.

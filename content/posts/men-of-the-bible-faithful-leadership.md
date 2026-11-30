@@ -10,22 +10,28 @@ printableTitle: "Biblical Leadership Reflection Guide"
 
 ## Begin with Scripture
 
-Nehemiah hears of Jerusalem's distress and responds with mourning, confession and prayer before approaching the king. Leadership begins with attention to others' needs. Read Nehemiah 1:1–11 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+Nehemiah hears of Jerusalem's distress and responds with mourning, confession and prayer before approaching the king. Leadership begins with attention to others' needs. Read Nehemiah 1:1–11. The whole chapter is a report and a prayer; nothing gets built yet.
+
+> And it came to pass, when I heard these words, that I sat down and wept, and mourned certain days, and fasted, and prayed before the God of heaven.
+>
+> When I heard these words, I sat down and wept, and mourned several days; and I fasted and prayed before the God of heaven.
+>
+> Nehemiah 1:4 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Before proposing a solution, listen to those affected. Write a prayer and identify one responsible action within your role. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Before proposing a solution, listen to those affected. Write a prayer and identify one responsible action within your role. Nehemiah was the king’s cupbearer, a trusted role, and he used that position to serve his people.
 
-Ask yourself: What does Nehemiah acknowledge in his prayer? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: What does Nehemiah acknowledge in his prayer? He confesses his own sins and his family’s, not only the nation’s. Good leaders start with honesty about themselves.
 
 ## Read a second passage
 
-Turn to Mark 10:42–45. How does Jesus contrast service with domination? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to Mark 10:42–45. How does Jesus contrast service with domination? Jesus says whoever wants to be great must be a servant, and points to his own life as the example.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+Choose one area where you lead: your home, your work, your church or a friendship. This week, ask one person in that area what they need, and listen without trying to fix it. Pray about what you heard for a day before you act. Then take one small step to serve.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Lord, give me a heart that notices what others are carrying. Make me quick to pray and slow to take control. Teach me to lead the way Jesus did, by serving. Amen.

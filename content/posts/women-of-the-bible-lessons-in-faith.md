@@ -10,22 +10,28 @@ printableTitle: "Women of the Bible Mini Study"
 
 ## Begin with Scripture
 
-Naomi returns toward Bethlehem after bereavement, and Ruth chooses to accompany her. The story begins with loss and uncertainty rather than a guaranteed happy outcome. Read Ruth 1:6–18 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+Naomi returns toward Bethlehem after bereavement, and Ruth chooses to accompany her. The story begins with loss and uncertainty rather than a guaranteed happy outcome. Read Ruth 1:6–18 and notice how Orpah and Ruth make different choices, and that neither is condemned.
+
+> And Ruth said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God.
+>
+> Ruth said, “Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.”
+>
+> Ruth 1:16 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Notice how loyalty takes practical form. Consider one person you can support without assuming you know what they need. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Notice how loyalty takes practical form. Consider one person you can support without assuming you know what they need. Ruth’s loyalty is costly. She leaves her homeland to stay with a grieving mother-in-law.
 
-Ask yourself: What choices do Naomi and Ruth face? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: What choices do Naomi and Ruth face? Naomi urges both women to go back. Ruth’s answer in verse 16 is one of the clearest statements of commitment in Scripture.
 
 ## Read a second passage
 
-Turn to Luke 10:38–42. What does Jesus affirm about Mary's choice? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to Luke 10:38–42. What does Jesus affirm about Mary's choice? Martha serves and Mary listens. Jesus speaks kindly to Martha while affirming that Mary has chosen what will not be taken from her.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+This week, read about one woman of the Bible each day: Ruth (Ruth 1), Hannah (1 Samuel 1), Esther (Esther 4), Mary (Luke 1:26–38) and Martha (John 11:17–27). For each one, write down one choice she made and what it shows about faith.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Lord, thank you for the women in your Word who trusted you in loss and uncertainty. Give me Ruth’s faithfulness and Mary’s attention to you. Show me who needs me to stay close this week. Amen.

@@ -11,22 +11,28 @@ product: 365-daily-verse-journal
 
 ## Begin with Scripture
 
-The opening psalm contrasts two ways of living and pictures the person who delights in God's instruction as a tree beside water. It is a wisdom poem, not a promise of an effortless life. Read Psalm 1 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+The opening psalm contrasts two ways of living and pictures the person who delights in God's instruction as a tree beside water. It is a wisdom poem, not a promise of an effortless life. Read all six verses of Psalm 1 and notice the two paths it describes and where each one leads.
+
+> But his delight is in the law of the LORD; and in his law doth he meditate day and night.
+>
+> But his delight is in the LORD’s law. On his law he meditates day and night.
+>
+> Psalm 1:2 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Keep a notebook beside your Bible. Record one observation and one question each day, even when you have only five minutes. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Keep a notebook beside your Bible. Record one observation and one question each day, even when you have only five minutes. The psalm pictures meditating day and night: not one long sitting, but coming back again and again. A short daily entry builds that kind of steady attention.
 
-Ask yourself: What does the tree image suggest about sustained attention to Scripture? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: What does the tree image suggest about sustained attention to Scripture? A tree does not grow in a day. Think about what one small, steady habit could look like for you a month from now.
 
 ## Read a second passage
 
-Turn to James 1:22–25. How does hearing differ from doing? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to James 1:22–25. How does hearing differ from doing? James warns against looking in a mirror and then forgetting what we saw. A journal helps you remember what you read and what you planned to do about it.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+Pick a set time and place for your journal this week, such as with your morning coffee. Use the same three lines each day: the passage, one thing I noticed and one question I have. Keep entries short so the habit is easy to keep. After seven days, read back through what you wrote.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Lord, plant me like a tree by the water. Give me a real delight in your Word, not just a sense of duty. Help me come back to it each day, and to remember and live what I read. Amen.

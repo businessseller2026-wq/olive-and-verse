@@ -11,22 +11,28 @@ product: womens-soap-study-journal
 
 ## Begin with Scripture
 
-James connects receiving God's word with action, including careful speech and care for vulnerable people. The mirror image exposes the danger of hearing without responding. Read James 1:19–27 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+James connects receiving God's word with action, including careful speech and care for vulnerable people. The mirror image exposes the danger of hearing without responding. Read James 1:19–27 and underline every action word: hear, speak, do, visit, keep.
+
+> But be ye doers of the word, and not hearers only, deceiving your own selves.
+>
+> But be doers of the word, and not only hearers, deluding your own selves.
+>
+> James 1:22 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Copy a short verse, observe its context, choose a concrete application and write a prayer. Keep observation separate from interpretation. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Copy a short verse, observe its context, choose a concrete application and write a prayer. Keep observation separate from interpretation. SOAP stands for Scripture, Observation, Application and Prayer. Write the verse out by hand, note what it says, decide one thing to do, then pray it back to God.
 
-Ask yourself: Which examples of practical obedience does James name? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: Which examples of practical obedience does James name? James is specific: bridling the tongue, and visiting orphans and widows in their trouble. Specific examples lead to better applications than general ones.
 
 ## Read a second passage
 
-Turn to Colossians 3:12–17. What attitudes and actions are encouraged? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to Colossians 3:12–17. What attitudes and actions are encouraged? Try a full SOAP entry on verse 12 or 13 and see how Paul’s list of attitudes turns into actions.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+Do one SOAP entry a day for the next five days, using one verse from James 1:19–27 each day. Give each letter its own line or box on the page. Keep the application small enough to do that same day. At the end of the week, look back over your applications and circle the one you want to keep practicing.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Lord, make me a doer of your Word and not only a hearer. Help me be quick to listen and slow to speak. Show me one way to live what I read today, and give me strength to follow through. Amen.

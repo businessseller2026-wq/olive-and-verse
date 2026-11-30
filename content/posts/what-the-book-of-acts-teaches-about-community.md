@@ -10,22 +10,28 @@ printableTitle: "Acts Community Study Guide"
 
 ## Begin with Scripture
 
-Luke describes the early believers gathering for teaching, fellowship, meals and prayer after Pentecost. Their shared life includes practical generosity. Read Acts 2:42–47 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+Luke describes the early believers gathering for teaching, fellowship, meals and prayer after Pentecost. Their shared life includes practical generosity. Read Acts 2:42–47 and count the different things the believers did together.
+
+> And they continued stedfastly in the apostles’ doctrine and fellowship, and in breaking of bread, and in prayers.
+>
+> They continued steadfastly in the apostles’ teaching and fellowship, in the breaking of bread, and prayer.
+>
+> Acts 2:42 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Choose one way to participate in a community this week: share a meal, offer help or make time to listen. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Choose one way to participate in a community this week: share a meal, offer help or make time to listen. Many of these believers had come to Jerusalem from other lands for Pentecost. Their life together was built on ordinary practices repeated day after day.
 
-Ask yourself: Which practices characterize the believers' shared life? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: Which practices characterize the believers' shared life? Verse 42 says they “continued stedfastly.” Community was something they kept showing up for.
 
 ## Read a second passage
 
-Turn to Acts 6:1–7. How does the community respond to an overlooked group? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to Acts 6:1–7. How does the community respond to an overlooked group? When some widows were being overlooked, the apostles listened to the complaint and chose people to make sure everyone was cared for. And the word of God kept spreading.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+Pick one of the four practices in verse 42: teaching, fellowship, breaking bread or prayer. Choose one way to practise it with someone else this week, such as inviting a friend for dinner or praying with a family member. Afterwards, write down what it was like.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Lord, thank you for the gift of your people. Help me show up faithfully, share what I have and notice anyone who is being overlooked. Make our homes and churches places of real fellowship. Amen.

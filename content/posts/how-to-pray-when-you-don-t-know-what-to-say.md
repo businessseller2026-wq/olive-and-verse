@@ -11,22 +11,28 @@ product: prayer-journal-for-women
 
 ## Begin with Scripture
 
-Jesus teaches his disciples to pray without performing for an audience. His model prayer includes worship, dependence, forgiveness and protection. Read Matthew 6:5–13 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+Jesus teaches his disciples to pray without performing for an audience. His model prayer includes worship, dependence, forgiveness and protection. Read Matthew 6:5–13, then read it again slowly. Notice what Jesus tells his listeners not to do before he shows them what to say.
+
+> But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret; and thy Father which seeth in secret shall reward thee openly.
+>
+> But you, when you pray, enter into your inner room, and having shut your door, pray to your Father who is in secret; and your Father who sees in secret will reward you openly.
+>
+> Matthew 6:6 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Write one sentence of praise, one honest request and one confession. Leave room for silence rather than forcing eloquence. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Write one sentence of praise, one honest request and one confession. Leave room for silence rather than forcing eloquence. Jesus’ pattern is short and plain. He does not ask for impressive words, only honest ones spoken to a Father who already knows what we need.
 
-Ask yourself: Which part of the model prayer is easiest to overlook? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: Which part of the model prayer is easiest to overlook? Read the prayer one line at a time and mark the line you usually skip. Spend a minute on that line today.
 
 ## Read a second passage
 
-Turn to Romans 8:26–27. What encouragement does Paul offer when words fail? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to Romans 8:26–27. What encouragement does Paul offer when words fail? Paul says the Spirit helps in our weakness and intercedes for us. Prayer does not depend on finding the right words first.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+For the next seven days, pray one line of the Lord’s Prayer each day and write a sentence about it. On day seven, pray the whole prayer slowly. If a day feels empty, write that down too; it is still a prayer.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Father in heaven, I don’t always know what to say. Thank you that you know what I need before I ask. Teach me to pray simply and honestly, and let your Spirit help me when my words run out. Amen.
