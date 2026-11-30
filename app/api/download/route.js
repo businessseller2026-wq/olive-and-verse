@@ -21,7 +21,10 @@ export async function GET(req) {
   const db = supabaseAdmin();
   if (!db) return new NextResponse('Downloads are not set up yet.', { status: 503 });
   const { data, error } = await db.storage.from('downloads').createSignedUrl(path, 600, { download: true });
-  if (error || !data?.signedUrl) return new NextResponse('Could not create the download. Please try again.', { status: 500 });
+  if (error || !data?.signedUrl) {
+    console.error('download: signed URL failed', { bucket: 'downloads', path, message: error?.message, status: error?.statusCode });
+    return new NextResponse('Could not create the download. Please try again.', { status: 500 });
+  }
 
   db.from('download_log').insert({ stripe_session_id: session.id, slug, license, file_path: path }).then(() => {}, () => {});
   return NextResponse.redirect(data.signedUrl, 302);
