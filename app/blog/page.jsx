@@ -52,7 +52,7 @@ export default async function BlogIndex({ searchParams }) {
       {featured && (
         <section>
           <div className="wrap" style={{ paddingTop: 64, paddingBottom: 32 }}>
-            <Link href={`/blog/${featured.slug}`} className="post-card grid cols-auto-340" style={{ gap: 40, alignItems: 'center' }}>
+            <Link href={`/blog/${featured.slug}`} className="post-card grid cols-auto-340" style={{ display: 'grid', gap: 40, alignItems: 'center' }}>
               <div className="img-ph" style={{ aspectRatio: '3 / 2' }}>
                 {featured.image ? <img src={featured.image} alt="" /> : <img src="/images/wreath.webp" alt="" style={{ width: 160, height: 155, objectFit: 'contain' }} />}
               </div>

@@ -2,7 +2,7 @@
 import { useState } from 'react';
 
 // variant "band": one-line email box (home, blog). variant "full": name + email + opt-in (free page).
-export default function SignupForm({ variant = 'band', source = 'site', onSuccess, buttonLabel = 'Send it to me' }) {
+export default function SignupForm({ variant = 'band', source = 'site', onSuccess, buttonLabel = 'Send it to me', printable = null }) {
   const [email, setEmail] = useState('');
   const [name, setName] = useState('');
   const [newsletter, setNewsletter] = useState(true);
@@ -17,7 +17,7 @@ export default function SignupForm({ variant = 'band', source = 'site', onSucces
       const res = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, name, newsletter: variant === 'band' ? true : newsletter, source }),
+        body: JSON.stringify({ email, name, newsletter: variant === 'band' ? true : newsletter, source, printable }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'Something went wrong.');

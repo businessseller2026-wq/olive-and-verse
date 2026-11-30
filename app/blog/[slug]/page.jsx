@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { getAllPosts, getPost, formatDate, slugifyCategory } from '@/lib/posts';
 import { TITLES } from '@/data/products';
 import { Cover, SignupBand } from '@/components/bits';
+import PostPrintable from '@/components/PostPrintable';
 
 export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
@@ -56,6 +57,8 @@ export default async function PostPage({ params }) {
           </div>
         )}
 
+        {post.printable && <PostPrintable title={post.printableTitle || 'Free printable'} url={post.printable} slug={post.slug} />}
+
         {related.length > 0 && (
           <div className="border-top">
             <div className="wrap stack" style={{ paddingTop: 56, paddingBottom: 80, gap: 28 }}>
@@ -73,7 +76,7 @@ export default async function PostPage({ params }) {
           </div>
         )}
       </article>
-      <SignupBand source={`post-${post.slug}`} />
+      {!post.printable && <SignupBand source={`post-${post.slug}`} />}
     </>
   );
 }
