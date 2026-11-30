@@ -61,7 +61,7 @@ export function SignupBand({ source = 'band' }) {
         <div className="stack">
           <p className="eyebrow">Free printable</p>
           <h2 style={{ fontSize: 40 }}>Free printables in your inbox</h2>
-          <p style={{ fontSize: 17, lineHeight: 1.6, color: '#E8E0D0' }}>Join the list for free downloads, plus a weekly verse and new printables.</p>
+          <p style={{ fontSize: 17, lineHeight: 1.6, color: '#E8E0D0' }}>Join the list for all 15 free printables, plus a weekly verse and news about new studies.</p>
         </div>
         <SignupForm source={source} />
       </div>

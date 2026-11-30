@@ -7,6 +7,8 @@ excerpt: "Explore James 1:19–27 with practical guidance for everyday faith and
 printable: /printables/what-is-the-soap-bible-study-method.pdf
 printableTitle: "SOAP Study Worksheets"
 product: soap-bible-study-journal
+image: /images/blog/what-is-the-soap-bible-study-method.webp
+printablePreview: /images/free/what-is-the-soap-bible-study-method.webp
 ---
 
 ## Begin with Scripture

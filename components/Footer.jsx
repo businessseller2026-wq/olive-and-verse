@@ -17,9 +17,9 @@ export default function Footer() {
           <nav aria-label="Footer">
             <div>
               <strong>Shop</strong>
-              <Link href="/shop">Printables</Link>
-              <Link href="/books">Books</Link>
-              <Link href="/shop?type=Bundles">Bundles</Link>
+              <Link href="/shop">All studies</Link>
+              <Link href="/free">Free printables</Link>
+              <Link href="/books">Browse by series</Link>
               <Link href="/licenses">Church &amp; group licenses</Link>
             </div>
             <div>

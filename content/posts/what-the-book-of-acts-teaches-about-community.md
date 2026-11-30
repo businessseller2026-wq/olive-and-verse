@@ -7,6 +7,8 @@ excerpt: "Explore Acts 2:42–47 with practical guidance for everyday faith and 
 printable: /printables/what-the-book-of-acts-teaches-about-community.pdf
 printableTitle: "Acts Community Study Guide"
 product: 28-days-through-acts
+image: /images/blog/what-the-book-of-acts-teaches-about-community.webp
+printablePreview: /images/free/what-the-book-of-acts-teaches-about-community.webp
 ---
 
 ## Begin with Scripture

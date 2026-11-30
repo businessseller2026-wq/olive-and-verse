@@ -7,6 +7,8 @@ excerpt: "Explore Philippians 4:10–14 with practical guidance for everyday fai
 printable: /printables/how-to-study-a-bible-verse-in-context.pdf
 printableTitle: "Verse Mapping Worksheets"
 product: bible-verse-mapping-workbook
+image: /images/blog/how-to-study-a-bible-verse-in-context.webp
+printablePreview: /images/free/how-to-study-a-bible-verse-in-context.webp
 ---
 
 ## Begin with Scripture

@@ -36,7 +36,7 @@ export default async function PostPage({ params }) {
         </div>
         {post.image && (
           <div className="wrap" style={{ maxWidth: 1040 }}>
-            <div className="img-ph" style={{ aspectRatio: '16 / 7' }}><img src={post.image} alt="" /></div>
+            <div className="img-ph" style={{ aspectRatio: '1200 / 630' }}><img src={post.image} alt="" /></div>
           </div>
         )}
         <div className="narrow prose" style={{ paddingTop: 48, paddingBottom: 24, maxWidth: 680 }} dangerouslySetInnerHTML={{ __html: post.html }} />
@@ -66,7 +66,7 @@ export default async function PostPage({ params }) {
               <div className="grid cols-auto-280">
                 {related.map((p) => (
                   <Link key={p.slug} href={`/blog/${p.slug}`} className="post-card">
-                    <div className="img-ph" style={{ aspectRatio: '3 / 2' }}>{p.image ? <img src={p.image} alt="" /> : 'Olive and Verse'}</div>
+                    <div className="img-ph" style={{ aspectRatio: '1200 / 630' }}>{p.image ? <img src={p.image} alt="" loading="lazy" /> : 'Olive and Verse'}</div>
                     <p className="eyebrow" style={{ fontSize: 12 }}>{p.category}</p>
                     <h3 style={{ fontSize: 22, lineHeight: 1.3 }}>{p.title}</h3>
                   </Link>

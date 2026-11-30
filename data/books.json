@@ -15,7 +15,12 @@
   "groupPrice": 2399,
   "paperbackPrice": 999,
   "image": "/images/books/28-days-through-acts.webp",
-  "file": "books/28-days-through-acts.pdf"
+  "file": "books/28-days-through-acts.pdf",
+  "previews": [
+   "/images/books/previews/28-days-through-acts-1.webp",
+   "/images/books/previews/28-days-through-acts-2.webp",
+   "/images/books/previews/28-days-through-acts-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-galatians",
@@ -33,7 +38,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-galatians.webp",
-  "file": "books/12-days-in-galatians.pdf"
+  "file": "books/12-days-in-galatians.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-galatians-1.webp",
+   "/images/books/previews/12-days-in-galatians-2.webp",
+   "/images/books/previews/12-days-in-galatians-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-ephesians",
@@ -51,7 +61,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-ephesians.webp",
-  "file": "books/12-days-in-ephesians.pdf"
+  "file": "books/12-days-in-ephesians.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-ephesians-1.webp",
+   "/images/books/previews/12-days-in-ephesians-2.webp",
+   "/images/books/previews/12-days-in-ephesians-3.webp"
+  ]
  },
  {
   "slug": "14-days-in-philippians",
@@ -69,7 +84,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/14-days-in-philippians.webp",
-  "file": "books/14-days-in-philippians.pdf"
+  "file": "books/14-days-in-philippians.pdf",
+  "previews": [
+   "/images/books/previews/14-days-in-philippians-1.webp",
+   "/images/books/previews/14-days-in-philippians-2.webp",
+   "/images/books/previews/14-days-in-philippians-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-colossians",
@@ -87,7 +107,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-colossians.webp",
-  "file": "books/12-days-in-colossians.pdf"
+  "file": "books/12-days-in-colossians.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-colossians-1.webp",
+   "/images/books/previews/12-days-in-colossians-2.webp",
+   "/images/books/previews/12-days-in-colossians-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-1-thessalonians",
@@ -105,7 +130,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-1-thessalonians.webp",
-  "file": "books/10-days-in-1-thessalonians.pdf"
+  "file": "books/10-days-in-1-thessalonians.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-1-thessalonians-1.webp",
+   "/images/books/previews/10-days-in-1-thessalonians-2.webp",
+   "/images/books/previews/10-days-in-1-thessalonians-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-2-thessalonians",
@@ -123,7 +153,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-2-thessalonians.webp",
-  "file": "books/10-days-in-2-thessalonians.pdf"
+  "file": "books/10-days-in-2-thessalonians.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-2-thessalonians-1.webp",
+   "/images/books/previews/10-days-in-2-thessalonians-2.webp",
+   "/images/books/previews/10-days-in-2-thessalonians-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-1-timothy",
@@ -141,7 +176,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-1-timothy.webp",
-  "file": "books/12-days-in-1-timothy.pdf"
+  "file": "books/12-days-in-1-timothy.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-1-timothy-1.webp",
+   "/images/books/previews/12-days-in-1-timothy-2.webp",
+   "/images/books/previews/12-days-in-1-timothy-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-2-timothy",
@@ -159,7 +199,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-2-timothy.webp",
-  "file": "books/10-days-in-2-timothy.pdf"
+  "file": "books/10-days-in-2-timothy.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-2-timothy-1.webp",
+   "/images/books/previews/10-days-in-2-timothy-2.webp",
+   "/images/books/previews/10-days-in-2-timothy-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-titus",
@@ -177,7 +222,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-titus.webp",
-  "file": "books/10-days-in-titus.pdf"
+  "file": "books/10-days-in-titus.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-titus-1.webp",
+   "/images/books/previews/10-days-in-titus-2.webp",
+   "/images/books/previews/10-days-in-titus-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-philemon",
@@ -195,7 +245,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-philemon.webp",
-  "file": "books/8-days-in-philemon.pdf"
+  "file": "books/8-days-in-philemon.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-philemon-1.webp",
+   "/images/books/previews/8-days-in-philemon-2.webp",
+   "/images/books/previews/8-days-in-philemon-3.webp"
+  ]
  },
  {
   "slug": "21-days-in-james",
@@ -213,7 +268,12 @@
   "groupPrice": 2099,
   "paperbackPrice": 999,
   "image": "/images/books/21-days-in-james.webp",
-  "file": "books/21-days-in-james.pdf"
+  "file": "books/21-days-in-james.pdf",
+  "previews": [
+   "/images/books/previews/21-days-in-james-1.webp",
+   "/images/books/previews/21-days-in-james-2.webp",
+   "/images/books/previews/21-days-in-james-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-1-peter",
@@ -231,7 +291,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-1-peter.webp",
-  "file": "books/10-days-in-1-peter.pdf"
+  "file": "books/10-days-in-1-peter.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-1-peter-1.webp",
+   "/images/books/previews/10-days-in-1-peter-2.webp",
+   "/images/books/previews/10-days-in-1-peter-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-2-peter",
@@ -249,7 +314,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-2-peter.webp",
-  "file": "books/10-days-in-2-peter.pdf"
+  "file": "books/10-days-in-2-peter.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-2-peter-1.webp",
+   "/images/books/previews/10-days-in-2-peter-2.webp",
+   "/images/books/previews/10-days-in-2-peter-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-1-john",
@@ -267,7 +337,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-1-john.webp",
-  "file": "books/10-days-in-1-john.pdf"
+  "file": "books/10-days-in-1-john.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-1-john-1.webp",
+   "/images/books/previews/10-days-in-1-john-2.webp",
+   "/images/books/previews/10-days-in-1-john-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-2-and-3-john",
@@ -285,7 +360,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-2-and-3-john.webp",
-  "file": "books/8-days-in-2-and-3-john.pdf"
+  "file": "books/8-days-in-2-and-3-john.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-2-and-3-john-1.webp",
+   "/images/books/previews/8-days-in-2-and-3-john-2.webp",
+   "/images/books/previews/8-days-in-2-and-3-john-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-jude",
@@ -303,7 +383,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-jude.webp",
-  "file": "books/8-days-in-jude.pdf"
+  "file": "books/8-days-in-jude.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-jude-1.webp",
+   "/images/books/previews/8-days-in-jude-2.webp",
+   "/images/books/previews/8-days-in-jude-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-ruth",
@@ -321,7 +406,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-ruth.webp",
-  "file": "books/12-days-in-ruth.pdf"
+  "file": "books/12-days-in-ruth.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-ruth-1.webp",
+   "/images/books/previews/12-days-in-ruth-2.webp",
+   "/images/books/previews/12-days-in-ruth-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-ezra",
@@ -339,7 +429,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-ezra.webp",
-  "file": "books/10-days-in-ezra.pdf"
+  "file": "books/10-days-in-ezra.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-ezra-1.webp",
+   "/images/books/previews/10-days-in-ezra-2.webp",
+   "/images/books/previews/10-days-in-ezra-3.webp"
+  ]
  },
  {
   "slug": "13-days-in-nehemiah",
@@ -357,7 +452,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/13-days-in-nehemiah.webp",
-  "file": "books/13-days-in-nehemiah.pdf"
+  "file": "books/13-days-in-nehemiah.pdf",
+  "previews": [
+   "/images/books/previews/13-days-in-nehemiah-1.webp",
+   "/images/books/previews/13-days-in-nehemiah-2.webp",
+   "/images/books/previews/13-days-in-nehemiah-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-esther",
@@ -375,7 +475,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-esther.webp",
-  "file": "books/10-days-in-esther.pdf"
+  "file": "books/10-days-in-esther.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-esther-1.webp",
+   "/images/books/previews/10-days-in-esther-2.webp",
+   "/images/books/previews/10-days-in-esther-3.webp"
+  ]
  },
  {
   "slug": "31-days-in-proverbs",
@@ -393,7 +498,12 @@
   "groupPrice": 2399,
   "paperbackPrice": 999,
   "image": "/images/books/31-days-in-proverbs.webp",
-  "file": "books/31-days-in-proverbs.pdf"
+  "file": "books/31-days-in-proverbs.pdf",
+  "previews": [
+   "/images/books/previews/31-days-in-proverbs-1.webp",
+   "/images/books/previews/31-days-in-proverbs-2.webp",
+   "/images/books/previews/31-days-in-proverbs-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-lamentations",
@@ -411,7 +521,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-lamentations.webp",
-  "file": "books/10-days-in-lamentations.pdf"
+  "file": "books/10-days-in-lamentations.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-lamentations-1.webp",
+   "/images/books/previews/10-days-in-lamentations-2.webp",
+   "/images/books/previews/10-days-in-lamentations-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-daniel-1-6",
@@ -429,7 +544,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-daniel-1-6.webp",
-  "file": "books/12-days-in-daniel-1-6.pdf"
+  "file": "books/12-days-in-daniel-1-6.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-daniel-1-6-1.webp",
+   "/images/books/previews/12-days-in-daniel-1-6-2.webp",
+   "/images/books/previews/12-days-in-daniel-1-6-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-daniel-7-12",
@@ -447,7 +567,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-daniel-7-12.webp",
-  "file": "books/12-days-in-daniel-7-12.pdf"
+  "file": "books/12-days-in-daniel-7-12.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-daniel-7-12-1.webp",
+   "/images/books/previews/12-days-in-daniel-7-12-2.webp",
+   "/images/books/previews/12-days-in-daniel-7-12-3.webp"
+  ]
  },
  {
   "slug": "14-days-in-hosea",
@@ -465,7 +590,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/14-days-in-hosea.webp",
-  "file": "books/14-days-in-hosea.pdf"
+  "file": "books/14-days-in-hosea.pdf",
+  "previews": [
+   "/images/books/previews/14-days-in-hosea-1.webp",
+   "/images/books/previews/14-days-in-hosea-2.webp",
+   "/images/books/previews/14-days-in-hosea-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-joel",
@@ -483,7 +613,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-joel.webp",
-  "file": "books/8-days-in-joel.pdf"
+  "file": "books/8-days-in-joel.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-joel-1.webp",
+   "/images/books/previews/8-days-in-joel-2.webp",
+   "/images/books/previews/8-days-in-joel-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-amos",
@@ -501,7 +636,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-amos.webp",
-  "file": "books/10-days-in-amos.pdf"
+  "file": "books/10-days-in-amos.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-amos-1.webp",
+   "/images/books/previews/10-days-in-amos-2.webp",
+   "/images/books/previews/10-days-in-amos-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-obadiah",
@@ -519,7 +659,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-obadiah.webp",
-  "file": "books/8-days-in-obadiah.pdf"
+  "file": "books/8-days-in-obadiah.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-obadiah-1.webp",
+   "/images/books/previews/8-days-in-obadiah-2.webp",
+   "/images/books/previews/8-days-in-obadiah-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-jonah",
@@ -537,7 +682,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-jonah.webp",
-  "file": "books/12-days-in-jonah.pdf"
+  "file": "books/12-days-in-jonah.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-jonah-1.webp",
+   "/images/books/previews/12-days-in-jonah-2.webp",
+   "/images/books/previews/12-days-in-jonah-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-micah",
@@ -555,7 +705,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-micah.webp",
-  "file": "books/10-days-in-micah.pdf"
+  "file": "books/10-days-in-micah.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-micah-1.webp",
+   "/images/books/previews/10-days-in-micah-2.webp",
+   "/images/books/previews/10-days-in-micah-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-nahum",
@@ -573,7 +728,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-nahum.webp",
-  "file": "books/8-days-in-nahum.pdf"
+  "file": "books/8-days-in-nahum.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-nahum-1.webp",
+   "/images/books/previews/8-days-in-nahum-2.webp",
+   "/images/books/previews/8-days-in-nahum-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-habakkuk",
@@ -591,7 +751,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-habakkuk.webp",
-  "file": "books/8-days-in-habakkuk.pdf"
+  "file": "books/8-days-in-habakkuk.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-habakkuk-1.webp",
+   "/images/books/previews/8-days-in-habakkuk-2.webp",
+   "/images/books/previews/8-days-in-habakkuk-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-zephaniah",
@@ -609,7 +774,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-zephaniah.webp",
-  "file": "books/8-days-in-zephaniah.pdf"
+  "file": "books/8-days-in-zephaniah.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-zephaniah-1.webp",
+   "/images/books/previews/8-days-in-zephaniah-2.webp",
+   "/images/books/previews/8-days-in-zephaniah-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-haggai",
@@ -627,7 +797,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-haggai.webp",
-  "file": "books/8-days-in-haggai.pdf"
+  "file": "books/8-days-in-haggai.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-haggai-1.webp",
+   "/images/books/previews/8-days-in-haggai-2.webp",
+   "/images/books/previews/8-days-in-haggai-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-malachi",
@@ -645,7 +820,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-malachi.webp",
-  "file": "books/8-days-in-malachi.pdf"
+  "file": "books/8-days-in-malachi.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-malachi-1.webp",
+   "/images/books/previews/8-days-in-malachi-2.webp",
+   "/images/books/previews/8-days-in-malachi-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-the-miracles-of-jesus",
@@ -663,7 +843,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-the-miracles-of-jesus.webp",
-  "file": "books/12-days-in-the-miracles-of-jesus.pdf"
+  "file": "books/12-days-in-the-miracles-of-jesus.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-the-miracles-of-jesus-1.webp",
+   "/images/books/previews/12-days-in-the-miracles-of-jesus-2.webp",
+   "/images/books/previews/12-days-in-the-miracles-of-jesus-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-the-parables-of-jesus",
@@ -681,7 +866,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-the-parables-of-jesus.webp",
-  "file": "books/12-days-in-the-parables-of-jesus.pdf"
+  "file": "books/12-days-in-the-parables-of-jesus.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-the-parables-of-jesus-1.webp",
+   "/images/books/previews/12-days-in-the-parables-of-jesus-2.webp",
+   "/images/books/previews/12-days-in-the-parables-of-jesus-3.webp"
+  ]
  },
  {
   "slug": "14-days-in-the-parables-of-jesus",
@@ -699,7 +889,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/14-days-in-the-parables-of-jesus.webp",
-  "file": "books/14-days-in-the-parables-of-jesus.pdf"
+  "file": "books/14-days-in-the-parables-of-jesus.pdf",
+  "previews": [
+   "/images/books/previews/14-days-in-the-parables-of-jesus-1.webp",
+   "/images/books/previews/14-days-in-the-parables-of-jesus-2.webp",
+   "/images/books/previews/14-days-in-the-parables-of-jesus-3.webp"
+  ]
  },
  {
   "slug": "12-days-in-the-sermon-on-the-mount",
@@ -717,7 +912,12 @@
   "groupPrice": 1499,
   "paperbackPrice": 899,
   "image": "/images/books/12-days-in-the-sermon-on-the-mount.webp",
-  "file": "books/12-days-in-the-sermon-on-the-mount.pdf"
+  "file": "books/12-days-in-the-sermon-on-the-mount.pdf",
+  "previews": [
+   "/images/books/previews/12-days-in-the-sermon-on-the-mount-1.webp",
+   "/images/books/previews/12-days-in-the-sermon-on-the-mount-2.webp",
+   "/images/books/previews/12-days-in-the-sermon-on-the-mount-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-the-i-am-sayings-of-jesus",
@@ -735,7 +935,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-the-i-am-sayings-of-jesus.webp",
-  "file": "books/8-days-in-the-i-am-sayings-of-jesus.pdf"
+  "file": "books/8-days-in-the-i-am-sayings-of-jesus.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-the-i-am-sayings-of-jesus-1.webp",
+   "/images/books/previews/8-days-in-the-i-am-sayings-of-jesus-2.webp",
+   "/images/books/previews/8-days-in-the-i-am-sayings-of-jesus-3.webp"
+  ]
  },
  {
   "slug": "10-days-in-the-fruit-of-the-spirit",
@@ -753,7 +958,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/10-days-in-the-fruit-of-the-spirit.webp",
-  "file": "books/10-days-in-the-fruit-of-the-spirit.pdf"
+  "file": "books/10-days-in-the-fruit-of-the-spirit.pdf",
+  "previews": [
+   "/images/books/previews/10-days-in-the-fruit-of-the-spirit-1.webp",
+   "/images/books/previews/10-days-in-the-fruit-of-the-spirit-2.webp",
+   "/images/books/previews/10-days-in-the-fruit-of-the-spirit-3.webp"
+  ]
  },
  {
   "slug": "14-days-of-living-with-a-grateful-heart",
@@ -771,7 +981,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/14-days-of-living-with-a-grateful-heart.webp",
-  "file": "books/14-days-of-living-with-a-grateful-heart.pdf"
+  "file": "books/14-days-of-living-with-a-grateful-heart.pdf",
+  "previews": [
+   "/images/books/previews/14-days-of-living-with-a-grateful-heart-1.webp",
+   "/images/books/previews/14-days-of-living-with-a-grateful-heart-2.webp",
+   "/images/books/previews/14-days-of-living-with-a-grateful-heart-3.webp"
+  ]
  },
  {
   "slug": "14-days-of-walking-by-faith",
@@ -789,7 +1004,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/14-days-of-walking-by-faith.webp",
-  "file": "books/14-days-of-walking-by-faith.pdf"
+  "file": "books/14-days-of-walking-by-faith.pdf",
+  "previews": [
+   "/images/books/previews/14-days-of-walking-by-faith-1.webp",
+   "/images/books/previews/14-days-of-walking-by-faith-2.webp",
+   "/images/books/previews/14-days-of-walking-by-faith-3.webp"
+  ]
  },
  {
   "slug": "8-days-in-biblical-prayers",
@@ -807,7 +1027,12 @@
   "groupPrice": 1199,
   "paperbackPrice": 899,
   "image": "/images/books/8-days-in-biblical-prayers.webp",
-  "file": "books/8-days-in-biblical-prayers.pdf"
+  "file": "books/8-days-in-biblical-prayers.pdf",
+  "previews": [
+   "/images/books/previews/8-days-in-biblical-prayers-1.webp",
+   "/images/books/previews/8-days-in-biblical-prayers-2.webp",
+   "/images/books/previews/8-days-in-biblical-prayers-3.webp"
+  ]
  },
  {
   "slug": "trusting-god-through-difficult-times",
@@ -825,7 +1050,12 @@
   "groupPrice": 2099,
   "paperbackPrice": 999,
   "image": "/images/books/trusting-god-through-difficult-times.webp",
-  "file": "books/trusting-god-through-difficult-times.pdf"
+  "file": "books/trusting-god-through-difficult-times.pdf",
+  "previews": [
+   "/images/books/previews/trusting-god-through-difficult-times-1.webp",
+   "/images/books/previews/trusting-god-through-difficult-times-2.webp",
+   "/images/books/previews/trusting-god-through-difficult-times-3.webp"
+  ]
  },
  {
   "slug": "soap-bible-study-journal",
@@ -843,7 +1073,12 @@
   "groupPrice": 2999,
   "paperbackPrice": 1199,
   "image": "/images/books/soap-bible-study-journal.webp",
-  "file": "books/soap-bible-study-journal.pdf"
+  "file": "books/soap-bible-study-journal.pdf",
+  "previews": [
+   "/images/books/previews/soap-bible-study-journal-1.webp",
+   "/images/books/previews/soap-bible-study-journal-2.webp",
+   "/images/books/previews/soap-bible-study-journal-3.webp"
+  ]
  },
  {
   "slug": "30-days-of-prayer",
@@ -861,7 +1096,12 @@
   "groupPrice": 2399,
   "paperbackPrice": 999,
   "image": "/images/books/30-days-of-prayer.webp",
-  "file": "books/30-days-of-prayer.pdf"
+  "file": "books/30-days-of-prayer.pdf",
+  "previews": [
+   "/images/books/previews/30-days-of-prayer-1.webp",
+   "/images/books/previews/30-days-of-prayer-2.webp",
+   "/images/books/previews/30-days-of-prayer-3.webp"
+  ]
  },
  {
   "slug": "praying-through-the-psalms",
@@ -879,7 +1119,12 @@
   "groupPrice": 2399,
   "paperbackPrice": 999,
   "image": "/images/books/praying-through-the-psalms.webp",
-  "file": "books/praying-through-the-psalms.pdf"
+  "file": "books/praying-through-the-psalms.pdf",
+  "previews": [
+   "/images/books/previews/praying-through-the-psalms-1.webp",
+   "/images/books/previews/praying-through-the-psalms-2.webp",
+   "/images/books/previews/praying-through-the-psalms-3.webp"
+  ]
  },
  {
   "slug": "30-days-of-scripture-writing",
@@ -897,7 +1142,12 @@
   "groupPrice": 2399,
   "paperbackPrice": 999,
   "image": "/images/books/30-days-of-scripture-writing.webp",
-  "file": "books/30-days-of-scripture-writing.pdf"
+  "file": "books/30-days-of-scripture-writing.pdf",
+  "previews": [
+   "/images/books/previews/30-days-of-scripture-writing-1.webp",
+   "/images/books/previews/30-days-of-scripture-writing-2.webp",
+   "/images/books/previews/30-days-of-scripture-writing-3.webp"
+  ]
  },
  {
   "slug": "bible-journaling-starter-workbook",
@@ -915,7 +1165,12 @@
   "groupPrice": 2399,
   "paperbackPrice": 999,
   "image": "/images/books/bible-journaling-starter-workbook.webp",
-  "file": "books/bible-journaling-starter-workbook.pdf"
+  "file": "books/bible-journaling-starter-workbook.pdf",
+  "previews": [
+   "/images/books/previews/bible-journaling-starter-workbook-1.webp",
+   "/images/books/previews/bible-journaling-starter-workbook-2.webp",
+   "/images/books/previews/bible-journaling-starter-workbook-3.webp"
+  ]
  },
  {
   "slug": "bible-verse-mapping-workbook",
@@ -933,7 +1188,12 @@
   "groupPrice": 2399,
   "paperbackPrice": 999,
   "image": "/images/books/bible-verse-mapping-workbook.webp",
-  "file": "books/bible-verse-mapping-workbook.pdf"
+  "file": "books/bible-verse-mapping-workbook.pdf",
+  "previews": [
+   "/images/books/previews/bible-verse-mapping-workbook-1.webp",
+   "/images/books/previews/bible-verse-mapping-workbook-2.webp",
+   "/images/books/previews/bible-verse-mapping-workbook-3.webp"
+  ]
  },
  {
   "slug": "bible-study-planner-and-binder",
@@ -951,7 +1211,12 @@
   "groupPrice": 3599,
   "paperbackPrice": 1299,
   "image": "/images/books/bible-study-planner-and-binder.webp",
-  "file": "books/bible-study-planner-and-binder.pdf"
+  "file": "books/bible-study-planner-and-binder.pdf",
+  "previews": [
+   "/images/books/previews/bible-study-planner-and-binder-1.webp",
+   "/images/books/previews/bible-study-planner-and-binder-2.webp",
+   "/images/books/previews/bible-study-planner-and-binder-3.webp"
+  ]
  },
  {
   "slug": "how-to-lead-a-small-group-bible-study",
@@ -969,7 +1234,12 @@
   "groupPrice": 2099,
   "paperbackPrice": 999,
   "image": "/images/books/how-to-lead-a-small-group-bible-study.webp",
-  "file": "books/how-to-lead-a-small-group-bible-study.pdf"
+  "file": "books/how-to-lead-a-small-group-bible-study.pdf",
+  "previews": [
+   "/images/books/previews/how-to-lead-a-small-group-bible-study-1.webp",
+   "/images/books/previews/how-to-lead-a-small-group-bible-study-2.webp",
+   "/images/books/previews/how-to-lead-a-small-group-bible-study-3.webp"
+  ]
  },
  {
   "slug": "women-of-the-bible",
@@ -987,7 +1257,12 @@
   "groupPrice": 2099,
   "paperbackPrice": 999,
   "image": "/images/books/women-of-the-bible.webp",
-  "file": "books/women-of-the-bible.pdf"
+  "file": "books/women-of-the-bible.pdf",
+  "previews": [
+   "/images/books/previews/women-of-the-bible-1.webp",
+   "/images/books/previews/women-of-the-bible-2.webp",
+   "/images/books/previews/women-of-the-bible-3.webp"
+  ]
  },
  {
   "slug": "men-of-faith",
@@ -1005,6 +1280,11 @@
   "groupPrice": 2099,
   "paperbackPrice": 999,
   "image": "/images/books/men-of-faith.webp",
-  "file": "books/men-of-faith.pdf"
+  "file": "books/men-of-faith.pdf",
+  "previews": [
+   "/images/books/previews/men-of-faith-1.webp",
+   "/images/books/previews/men-of-faith-2.webp",
+   "/images/books/previews/men-of-faith-3.webp"
+  ]
  }
 ]

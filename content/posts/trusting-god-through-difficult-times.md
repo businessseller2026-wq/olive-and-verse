@@ -7,6 +7,8 @@ excerpt: "Explore Psalm 13 with practical guidance for everyday faith and the fr
 printable: /printables/trusting-god-through-difficult-times.pdf
 printableTitle: "Hope in Hard Seasons Reflection Guide"
 product: trusting-god-through-difficult-times
+image: /images/blog/trusting-god-through-difficult-times.webp
+printablePreview: /images/free/trusting-god-through-difficult-times.webp
 ---
 
 ## Begin with Scripture

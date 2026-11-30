@@ -11,9 +11,9 @@ export default function Help() {
       <h2>What paper size are the printables?</h2>
       <p>Printables are US Letter size (8.5 × 11 in). They also print on A4 paper if you choose “Fit to page” in your print settings.</p>
       <h2>Is anything shipped?</h2>
-      <p>No. Printables are digital files. Paperbacks are sold and shipped by Amazon.</p>
+      <p>No. Printables are digital files you download and print yourself.</p>
       <h2>Which Bible translation do you use?</h2>
-      <p>The King James Version, with a plain-language line from the World English Bible, British Edition. Both are public domain.</p>
+      <p>Our studies list readings by reference, so you can use the Bible you already have. Where we quote Scripture, we use the King James Version with a line from the World English Bible, British Edition. Both are public domain.</p>
       <h2>Can I get a refund?</h2>
       <p>Because files are delivered instantly, sales are final. If a file won&apos;t open or something is wrong, email us and we&apos;ll make it right.</p>
       <h2>Still need help?</h2>

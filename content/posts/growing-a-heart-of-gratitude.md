@@ -7,6 +7,8 @@ excerpt: "Explore Luke 17:11–19 with practical guidance for everyday faith and
 printable: /printables/growing-a-heart-of-gratitude.pdf
 printableTitle: "7-Day Gratitude Journal"
 product: 14-days-of-living-with-a-grateful-heart
+image: /images/blog/growing-a-heart-of-gratitude.webp
+printablePreview: /images/free/growing-a-heart-of-gratitude.webp
 ---
 
 ## Begin with Scripture

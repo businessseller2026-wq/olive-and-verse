@@ -7,6 +7,8 @@ excerpt: "Explore Ruth 1:6–18 with practical guidance for everyday faith and t
 printable: /printables/women-of-the-bible-lessons-in-faith.pdf
 printableTitle: "Women of the Bible Mini Study"
 product: women-of-the-bible
+image: /images/blog/women-of-the-bible-lessons-in-faith.webp
+printablePreview: /images/free/women-of-the-bible-lessons-in-faith.webp
 ---
 
 ## Begin with Scripture

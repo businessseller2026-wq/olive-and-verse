@@ -7,6 +7,8 @@ excerpt: "Explore Nehemiah 1:1–11 with practical guidance for everyday faith a
 printable: /printables/men-of-the-bible-faithful-leadership.pdf
 printableTitle: "Biblical Leadership Reflection Guide"
 product: men-of-faith
+image: /images/blog/men-of-the-bible-faithful-leadership.webp
+printablePreview: /images/free/men-of-the-bible-faithful-leadership.webp
 ---
 
 ## Begin with Scripture

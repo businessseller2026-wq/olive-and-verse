@@ -29,15 +29,15 @@ export default function About() {
         <div className="wrap grid cols-auto-280" style={{ paddingTop: 72, paddingBottom: 72 }}>
           <div className="stack" style={{ gap: 10 }}>
             <h3 style={{ fontSize: 24 }}>Scripture we use</h3>
-            <p className="muted" style={{ lineHeight: 1.65 }}>Every journal uses the King James Version, with a plain-language line from the World English Bible. Both are public domain.</p>
+            <p className="muted" style={{ lineHeight: 1.65 }}>Our studies list readings by reference so you can use your own Bible. Where we quote Scripture, we use the King James Version with a line from the World English Bible. Both are public domain.</p>
           </div>
           <div className="stack" style={{ gap: 10 }}>
             <h3 style={{ fontSize: 24 }}>For everyone</h3>
             <p className="muted" style={{ lineHeight: 1.65 }}>Journals for women, men, kids, teens and couples, plus church and group licenses.</p>
           </div>
           <div className="stack" style={{ gap: 10 }}>
-            <h3 style={{ fontSize: 24 }}>Print or paperback</h3>
-            <p className="muted" style={{ lineHeight: 1.65 }}>Download a printable today, or order the paperback from Amazon.</p>
+            <h3 style={{ fontSize: 24 }}>Print at home</h3>
+            <p className="muted" style={{ lineHeight: 1.65 }}>Download a study today and print it at home or at a print shop.</p>
           </div>
         </div>
       </section>

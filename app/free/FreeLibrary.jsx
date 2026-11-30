@@ -43,15 +43,15 @@ export default function FreeLibrary({ items }) {
           <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 28 }}>
             {items.map((f) => (
               <div key={f.title} style={{ background: 'var(--cream-2)', display: 'flex', flexDirection: 'column' }}>
-                <div className="img-ph" style={{ aspectRatio: '4 / 3', background: 'var(--cream)', position: 'relative' }}>
-                  <img src="/images/wreath.webp" alt="" style={{ width: 70, height: 68, objectFit: 'contain', opacity: 0.8 }} />
+                <div className="img-ph" style={{ aspectRatio: '4 / 3', background: 'var(--linen)', position: 'relative' }}>
+                  {f.image ? <img src={f.image} alt={`${f.title} preview`} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'contain', padding: 16, filter: 'drop-shadow(0 6px 12px rgba(42,41,36,.15))' }} /> : <img src="/images/wreath.webp" alt="" style={{ width: 70, height: 68, objectFit: 'contain', opacity: 0.8 }} />}
                   {!unlocked && (
                     <span className="badge" style={{ left: 'auto', right: 12, background: 'var(--green)', color: 'var(--on-green)' }}>Free with email</span>
                   )}
                 </div>
                 <div className="stack" style={{ padding: 20, gap: 8 }}>
                   <h3 style={{ fontSize: 20 }}>{f.title}</h3>
-                  <p className="muted" style={{ fontSize: 15 }}>{f.desc}</p>
+                  <p className="muted" style={{ fontSize: 15 }}>Goes with <a href={`/blog/${f.post}`}>{f.postTitle}</a></p>
                   {unlocked && (f.url ? (
                     <a href={f.url} className="btn btn-green btn-sm" target="_blank" rel="noopener noreferrer" download>Download PDF</a>
                   ) : (

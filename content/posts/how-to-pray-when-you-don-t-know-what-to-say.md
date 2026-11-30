@@ -7,6 +7,8 @@ excerpt: "Explore Matthew 6:5–13 with practical guidance for everyday faith an
 printable: /printables/how-to-pray-when-you-don-t-know-what-to-say.pdf
 printableTitle: "7-Day Prayer Journal"
 product: 30-days-of-prayer
+image: /images/blog/how-to-pray-when-you-don-t-know-what-to-say.webp
+printablePreview: /images/free/how-to-pray-when-you-don-t-know-what-to-say.webp
 ---
 
 ## Begin with Scripture

@@ -6,6 +6,8 @@ category: Devotionals
 excerpt: "Explore Ephesians 4:25–32 with practical guidance for everyday faith and the free Forgiveness Reflection Workbook from Olive and Verse."
 printable: /printables/learning-to-forgive-with-wisdom.pdf
 printableTitle: "Forgiveness Reflection Workbook"
+image: /images/blog/learning-to-forgive-with-wisdom.webp
+printablePreview: /images/free/learning-to-forgive-with-wisdom.webp
 ---
 
 ## Begin with Scripture
