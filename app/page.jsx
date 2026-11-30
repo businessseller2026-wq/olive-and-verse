@@ -1,11 +1,11 @@
 import Link from 'next/link';
 import { Divider, Cover, SignupBand, PSALM_119_105 } from '@/components/bits';
-import { VISIBLE_TITLES as TITLES } from '@/data/products';
+import { FEATURED_TITLES } from '@/data/products';
 import { getAllPosts, formatDate } from '@/lib/posts';
 import { SITE } from '@/lib/site';
 
 export default function Home() {
-  const featured = TITLES.filter((t) => t.featured).slice(0, 4);
+  const featured = FEATURED_TITLES.slice(0, 4);
   const posts = getAllPosts().slice(0, 3);
   return (
     <>
@@ -47,7 +47,7 @@ export default function Home() {
             <Link href="/shop" className="card">
               <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#5E6140" strokeWidth="1.4" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" /><path d="M14 3v5h5" /><path d="M10 13h6M10 17h6" /></svg>
               <h3 className="h-sm">Printables &amp; PNGs</h3>
-              <p className="muted">Instant-download journals, verse cards, reading plans and art. US Letter and A4.</p>
+              <p className="muted">Instant-download Bible studies, journals and workbooks to print at home. US Letter size.</p>
               <span style={{ fontWeight: 600, color: 'var(--green)' }}>Shop downloads →</span>
             </Link>
             <Link href="/books" className="card">
@@ -70,8 +70,8 @@ export default function Home() {
         <div className="wrap section stack" style={{ gap: 40 }}>
           <div className="between">
             <div className="stack" style={{ gap: 10 }}>
-              <p className="eyebrow">Journals</p>
-              <h2 className="h-md">Featured journals</h2>
+              <p className="eyebrow">Bible studies</p>
+              <h2 className="h-md">Featured studies</h2>
             </div>
             <Link href="/books" style={{ fontWeight: 600 }}>View all books →</Link>
           </div>
@@ -80,7 +80,7 @@ export default function Home() {
               <article key={t.slug} className="stack">
                 <Cover name={t.name} image={t.image} />
                 <h3 style={{ fontSize: 20 }}>{t.name}</h3>
-                <p className="muted" style={{ fontSize: 15 }}>{t.summary}</p>
+                <p className="muted" style={{ fontSize: 15 }}>{t.forWho}</p>
                 <div className="row" style={{ gap: 10 }}>
                   {t.amazonUrl ? (
                     <a href={t.amazonUrl} className="btn btn-green btn-sm" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>

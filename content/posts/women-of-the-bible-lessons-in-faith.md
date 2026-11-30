@@ -6,6 +6,7 @@ category: Bible Study
 excerpt: "Explore Ruth 1:6–18 with practical guidance for everyday faith and the free Women of the Bible Mini Study from Olive and Verse."
 printable: /printables/women-of-the-bible-lessons-in-faith.pdf
 printableTitle: "Women of the Bible Mini Study"
+product: women-of-the-bible
 ---
 
 ## Begin with Scripture

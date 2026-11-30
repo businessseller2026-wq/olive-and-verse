@@ -1,28 +1,28 @@
 // Olive and Verse catalog.
-// Edit this file to add titles, prices, Amazon links and images.
 //
-// price / groupPrice: in cents (e.g. 799 = $7.99). Leave null until set;
-//   a printable with no price shows "Price coming soon" and can't be bought.
-// amazonUrl: the paperback's Amazon link. null = "Amazon link coming soon".
-// image: a path under /public (e.g. '/images/products/soap-women.jpg'), or null.
-// files: paths inside the private Supabase Storage bucket "downloads".
-//   personal = the files a Personal license buyer gets,
-//   group    = the files a Church & Group license buyer gets.
+// The books themselves live in data/books.json (one entry per book):
+//   price / groupPrice / paperbackPrice: in cents (499 = $4.99)
+//   image: cover image under /public
+//   file:  the printable PDF's path inside the private Supabase Storage bucket "downloads"
+//   amazonUrl (optional): add the paperback's Amazon link to show a "Buy on Amazon" button
+//   featured (optional): true to show it on the home page
+//   hidden (optional): true to keep it off the shop
+import BOOKS from './books.json';
 
 export const SERIES = [
-  { id: '31-days', name: '31 Days', desc: 'A month of guided study in one book of the Bible.' },
-  { id: 'soap', name: 'SOAP Study', desc: 'Scripture, Observation, Application, Prayer.' },
-  { id: 'prayer', name: 'Prayer Journals', desc: 'Guided pages for daily prayer.' },
-  { id: '365', name: '365 Daily Verse', desc: 'One verse and reflection for every day of the year.' },
-  { id: 'memory', name: 'Scripture Memory', desc: 'Learn and review one verse at a time.' },
-  { id: 'more', name: 'More journals', desc: 'Sermon notes, kids, teens and couples.' },
+  { id: 'nt', name: 'New Testament studies', desc: 'Guided studies through books of the New Testament.' },
+  { id: 'ot', name: 'Old Testament studies', desc: 'Guided studies through books of the Old Testament.' },
+  { id: 'jesus', name: 'The life and teaching of Jesus', desc: 'Parables, miracles, the Sermon on the Mount and the I Am sayings.' },
+  { id: 'topical', name: 'Topical studies', desc: 'Short studies on faith, gratitude, prayer and hard seasons.' },
+  { id: 'journals', name: 'Journals & workbooks', desc: 'SOAP, prayer, Scripture writing, verse mapping and planning.' },
+  { id: 'people', name: 'People of the Bible', desc: 'Twelve-week studies of men and women in Scripture.' },
 ];
 
-export const AUDIENCES = ['Women', 'Men', 'Kids & Teens', 'Couples', 'Everyone'];
+export const AUDIENCES = ['Women', 'Men', 'Everyone'];
+
+const FEATURED = ['soap-bible-study-journal', '21-days-in-james', 'praying-through-the-psalms', 'women-of-the-bible'];
 
 const title = (o) => ({
-  price: null,
-  groupPrice: null,
   amazonUrl: null,
   image: null,
   printable: true,
@@ -30,52 +30,28 @@ const title = (o) => ({
   featured: false,
   hidden: false,
   summary: '',
-  inside: '[Page count] pages.',
-  files: { personal: [], group: [] },
   ...o,
 });
 
 export const TITLES = [
-  title({ slug: '31-days-in-proverbs', name: '31 Days in Proverbs', series: '31-days', audience: ['Everyone'], featured: true,
-    summary: 'A month of daily study in Proverbs, one chapter a day.' }),
-  title({ slug: '31-days-in-psalms', name: '31 Days in Psalms', series: '31-days', audience: ['Everyone'],
-    summary: 'A month of daily study in the Psalms.' }),
-  title({ slug: 'womens-soap-study-journal', name: "Women's SOAP Study Journal", series: 'soap', audience: ['Women'], featured: true,
-    summary: 'Guided pages for Scripture, Observation, Application and Prayer.',
-    inside: '[Page count] pages: how-to guide, SOAP study pages, prayer list and reading log.' }),
-  title({ slug: 'prayer-journal-for-women', name: 'Prayer Journal for Women', series: 'prayer', audience: ['Women'], featured: true,
-    summary: 'Guided prayer pages with space for requests and answers.' }),
-  title({ slug: '365-daily-verse-journal', name: '365 Daily Verse Journal', series: '365', audience: ['Everyone'], featured: true,
-    summary: 'One verse and reflection for every day of the year.' }),
-  title({ slug: '365-daily-verse-journal-women', name: '365 Daily Verse Journal for Women', series: '365', audience: ['Women'],
-    summary: 'A year of daily verses and reflection pages for women.' }),
-  title({ slug: '365-daily-verse-journal-men', name: '365 Daily Verse Journal for Men', series: '365', audience: ['Men'],
-    summary: 'A year of daily verses and reflection pages for men.' }),
-  title({ slug: 'scripture-memory-journal-women', name: 'Scripture Memory Journal for Women', series: 'memory', audience: ['Women'],
-    summary: 'Learn and review one verse at a time.' }),
-  title({ slug: 'scripture-memory-journal-men', name: 'Scripture Memory Journal for Men', series: 'memory', audience: ['Men'],
-    summary: 'Learn and review one verse at a time.' }),
-  title({ slug: 'sermon-notes-journal', name: 'Sermon Notes Journal', series: 'more', audience: ['Everyone'],
-    summary: 'Pages for taking notes during church.' }),
-  title({ slug: 'kids-bible-journal', name: 'Kids Bible Journal', series: 'more', audience: ['Kids & Teens'],
-    summary: 'Simple Bible journal pages for kids.' }),
-  title({ slug: 'teens-bible-journal', name: 'Teens Bible Journal', series: 'more', audience: ['Kids & Teens'],
-    summary: 'Bible journal pages for teens.' }),
+  ...BOOKS.map((b) =>
+    title({
+      ...b,
+      featured: b.featured ?? FEATURED.includes(b.slug),
+      inside: `${b.pages} printable pages (US Letter, 8.5 × 11 in). ${b.forWho}.`,
+      files: { personal: [b.file], group: [b.file] },
+    })
+  ),
   // Hidden $1 item for testing checkout. Not shown in the shop, books or sitemap.
-  // Delete this entry (or set price: null) once testing is done.
-  title({ slug: 'test-checkout', name: 'Test Checkout Item', series: 'more', audience: ['Everyone'], hidden: true, paperback: false,
+  // Delete this entry once you switch Stripe to live mode.
+  title({ slug: 'test-checkout', name: 'Test Checkout Item', series: 'topical', audience: ['Everyone'], hidden: true, paperback: false,
     price: 100, groupPrice: 200, summary: 'Hidden test item for checking checkout and downloads.', inside: 'One test PDF.',
     files: { personal: ['test/test-download.pdf'], group: ['test/test-download.pdf'] } }),
-  title({ slug: 'couples-devotional', name: 'Couples Devotional', series: 'more', audience: ['Couples'],
-    summary: 'Devotional pages to read and pray through together.' }),
 ];
 
-export const BUNDLES = [
-  { slug: '31-days-series-bundle', name: '31 Days Series Bundle', series: '31-days', audience: ['Everyone'],
-    includes: ['31-days-in-proverbs', '31-days-in-psalms'], price: null, groupPrice: null, image: null,
-    summary: 'Every 31 Days printable in one download.', inside: 'All 31 Days printables.',
-    files: { personal: [], group: [] } },
-];
+export const FEATURED_TITLES = FEATURED.map((s) => TITLES.find((t) => t.slug === s)).filter(Boolean);
+
+export const BUNDLES = [];
 
 // Everything sold as a download on this site (printables + bundles)
 export function getSellable(slug) {
@@ -101,11 +77,12 @@ export function shopItems() {
   const items = [];
   for (const t of TITLES) {
     if (t.hidden) continue;
-    if (t.printable) items.push({ key: `${t.slug}-p`, slug: t.slug, name: t.name, type: 'Printable download', series: t.series, audience: t.audience, sub: 'Printable · US Letter + A4', price: t.price, image: t.image, href: `/shop/${t.slug}` });
-    if (t.paperback) items.push({ key: `${t.slug}-b`, slug: t.slug, name: t.name, type: 'Paperback (Amazon)', series: t.series, audience: t.audience, sub: '6 x 9 paperback', price: null, image: t.image, href: t.amazonUrl || '/books', external: !!t.amazonUrl });
+    if (t.printable) items.push({ key: `${t.slug}-p`, slug: t.slug, name: t.name, type: 'Printable download', series: t.series, audience: t.audience, sub: `Printable · ${t.pages} pages · US Letter`, price: t.price, image: t.image, href: `/shop/${t.slug}` });
+    if (t.paperback && t.amazonUrl) items.push({ key: `${t.slug}-b`, slug: t.slug, name: t.name, type: 'Paperback (Amazon)', series: t.series, audience: t.audience, sub: '6 × 9 paperback', price: null, image: t.image, href: t.amazonUrl || `/books#${t.series}`, external: !!t.amazonUrl });
   }
   for (const b of BUNDLES) items.push({ key: `${b.slug}-x`, slug: b.slug, name: b.name, type: 'Bundles', series: b.series, audience: b.audience, sub: 'Printable bundle', price: b.price, image: b.image, href: `/shop/${b.slug}` });
-  return items;
+  // Featured books first, then the rest in series order
+  return items.sort((a, b) => (FEATURED.includes(b.slug) ? 1 : 0) - (FEATURED.includes(a.slug) ? 1 : 0));
 }
 
 export const LICENSES = {

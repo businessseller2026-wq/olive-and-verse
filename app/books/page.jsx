@@ -2,12 +2,12 @@ import Link from 'next/link';
 import { PageBanner, Cover } from '@/components/bits';
 import { SERIES, VISIBLE_TITLES as TITLES } from '@/data/products';
 
-export const metadata = { title: 'Journals & Books', description: 'Bible study journals as 6 x 9 paperbacks on Amazon and as printables.' };
+export const metadata = { title: 'Journals & Books', description: 'Bible studies, journals and workbooks as 6 × 9 paperbacks on Amazon and as printables.' };
 
 export default function Books() {
   return (
     <>
-      <PageBanner crumb="Books" title="Journals & Books" sub="Every journal comes as a 6 x 9 paperback on Amazon, and most also come as a printable you can download here." />
+      <PageBanner crumb="Books" title="Journals & Books" sub="Every study comes as a 6 × 9 paperback on Amazon and as a printable you can download here." />
       <section>
         <div className="wrap" style={{ paddingTop: 24 }}>
           <nav aria-label="Jump to series" className="row" style={{ gap: 10, padding: '16px 0', borderBottom: '1px solid var(--line)' }}>

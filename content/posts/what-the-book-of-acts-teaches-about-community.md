@@ -6,6 +6,7 @@ category: Bible Study
 excerpt: "Explore Acts 2:42–47 with practical guidance for everyday faith and the free Acts Community Study Guide from Olive and Verse."
 printable: /printables/what-the-book-of-acts-teaches-about-community.pdf
 printableTitle: "Acts Community Study Guide"
+product: 28-days-through-acts
 ---
 
 ## Begin with Scripture

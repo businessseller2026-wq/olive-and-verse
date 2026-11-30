@@ -6,6 +6,7 @@ category: Devotionals
 excerpt: "Explore Psalm 13 with practical guidance for everyday faith and the free Hope in Hard Seasons Reflection Guide from Olive and Verse."
 printable: /printables/trusting-god-through-difficult-times.pdf
 printableTitle: "Hope in Hard Seasons Reflection Guide"
+product: trusting-god-through-difficult-times
 ---
 
 ## Begin with Scripture

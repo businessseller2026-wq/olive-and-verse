@@ -6,7 +6,7 @@ category: Bible Study
 excerpt: "Explore Psalm 1 with practical guidance for everyday faith and the free Scripture Journaling Starter Pages from Olive and Verse."
 printable: /printables/how-to-build-a-bible-journaling-habit.pdf
 printableTitle: "Scripture Journaling Starter Pages"
-product: 365-daily-verse-journal
+product: bible-journaling-starter-workbook
 ---
 
 ## Begin with Scripture

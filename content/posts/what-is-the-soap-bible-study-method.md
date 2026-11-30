@@ -6,7 +6,7 @@ category: Bible Study
 excerpt: "Explore James 1:19–27 with practical guidance for everyday faith and the free SOAP Study Worksheets from Olive and Verse."
 printable: /printables/what-is-the-soap-bible-study-method.pdf
 printableTitle: "SOAP Study Worksheets"
-product: womens-soap-study-journal
+product: soap-bible-study-journal
 ---
 
 ## Begin with Scripture
