@@ -40,7 +40,7 @@ export default function ShopGrid({ items, series, audiences, initialType }) {
     <div className="shop-layout">
       <aside aria-label="Filters">
         <p className="eyebrow">Filter</p>
-        <Group title="Type" options={TYPES.map((t) => ({ value: t, label: t }))} list={types} set={setTypes} />
+        <Group title="Type" options={TYPES.filter((t) => items.some((i) => i.type === t)).map((t) => ({ value: t, label: t }))} list={types} set={setTypes} />
         <Group title="For" options={audiences.map((a) => ({ value: a, label: a }))} list={aud} set={setAud} />
         <Group title="Series" options={series.map((s) => ({ value: s.id, label: s.name }))} list={ser} set={setSer} />
         {(types.length || aud.length || ser.length) > 0 && (
@@ -64,10 +64,10 @@ export default function ShopGrid({ items, series, audiences, initialType }) {
             const [bg, ink] = BG[p.type];
             const inner = (
               <>
-                <div className="thumb" style={{ background: bg }}>
+                <div className="thumb" style={{ background: p.image ? '#EBE0D0' : bg }}>
                   <span className="badge">{BADGE[p.type]}</span>
                   {p.image ? (
-                    <img className="photo" src={p.image} alt="" />
+                    <img className="photo" src={p.image} alt="" loading="lazy" />
                   ) : (
                     <>
                       <img src="/images/wreath.webp" alt="" style={{ width: 72, height: 70, objectFit: 'contain' }} />

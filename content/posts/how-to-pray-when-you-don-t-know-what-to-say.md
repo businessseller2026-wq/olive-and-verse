@@ -6,7 +6,7 @@ category: Prayer
 excerpt: "Explore Matthew 6:5–13 with practical guidance for everyday faith and the free 7-Day Prayer Journal from Olive and Verse."
 printable: /printables/how-to-pray-when-you-don-t-know-what-to-say.pdf
 printableTitle: "7-Day Prayer Journal"
-product: prayer-journal-for-women
+product: 30-days-of-prayer
 ---
 
 ## Begin with Scripture

@@ -6,6 +6,7 @@ category: Family Faith
 excerpt: "Explore Hebrews 10:19–25 with practical guidance for everyday faith and the free Small Group Starter Kit from Olive and Verse."
 printable: /printables/how-to-start-a-small-group-bible-study.pdf
 printableTitle: "Small Group Starter Kit"
+product: how-to-lead-a-small-group-bible-study
 ---
 
 ## Begin with Scripture

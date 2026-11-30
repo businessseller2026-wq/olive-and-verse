@@ -41,9 +41,9 @@ export function PageBanner({ crumb, title, sub }) {
 
 export function Cover({ name, image, size = 'md' }) {
   return (
-    <div className="cover" style={size === 'sm' ? { width: 84, padding: 10, boxShadow: 'none', flex: 'none' } : undefined}>
+    <div className={`cover${image ? ' has-photo' : ''}`} style={size === 'sm' ? { width: 84, padding: image ? 0 : 10, flex: 'none' } : undefined}>
       {image ? (
-        <img className="photo" src={image} alt={`${name} cover`} />
+        <img className="photo" src={image} alt={`${name} cover`} loading="lazy" />
       ) : (
         <>
           <img src="/images/wreath.webp" alt="" style={size === 'sm' ? { width: 54, height: 52, objectFit: 'contain' } : { width: 92, height: 90, objectFit: 'contain' }} />

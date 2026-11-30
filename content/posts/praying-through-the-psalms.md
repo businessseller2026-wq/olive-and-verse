@@ -6,7 +6,7 @@ category: Prayer
 excerpt: "Explore Psalm 42 with practical guidance for everyday faith and the free Psalms Prayer Reflection Pages from Olive and Verse."
 printable: /printables/praying-through-the-psalms.pdf
 printableTitle: "Psalms Prayer Reflection Pages"
-product: 31-days-in-psalms
+product: praying-through-the-psalms
 ---
 
 ## Begin with Scripture

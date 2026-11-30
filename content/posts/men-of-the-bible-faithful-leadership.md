@@ -6,6 +6,7 @@ category: Bible Study
 excerpt: "Explore Nehemiah 1:1–11 with practical guidance for everyday faith and the free Biblical Leadership Reflection Guide from Olive and Verse."
 printable: /printables/men-of-the-bible-faithful-leadership.pdf
 printableTitle: "Biblical Leadership Reflection Guide"
+product: men-of-faith
 ---
 
 ## Begin with Scripture

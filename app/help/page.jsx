@@ -9,7 +9,7 @@ export default function Help() {
       <h2>Where are my downloads?</h2>
       <p>Right after checkout you&apos;ll land on a page with your download buttons. We also email you a link to that page. Keep the email: the link keeps working.</p>
       <h2>What paper size are the printables?</h2>
-      <p>Each printable comes in US Letter and A4.</p>
+      <p>Printables are US Letter size (8.5 × 11 in). They also print on A4 paper if you choose “Fit to page” in your print settings.</p>
       <h2>Is anything shipped?</h2>
       <p>No. Printables are digital files. Paperbacks are sold and shipped by Amazon.</p>
       <h2>Which Bible translation do you use?</h2>

@@ -6,6 +6,7 @@ category: Verse Reflections
 excerpt: "Explore Philippians 4:10–14 with practical guidance for everyday faith and the free Verse Mapping Worksheets from Olive and Verse."
 printable: /printables/how-to-study-a-bible-verse-in-context.pdf
 printableTitle: "Verse Mapping Worksheets"
+product: bible-verse-mapping-workbook
 ---
 
 ## Begin with Scripture

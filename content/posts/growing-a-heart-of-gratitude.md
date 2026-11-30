@@ -6,6 +6,7 @@ category: Devotionals
 excerpt: "Explore Luke 17:11–19 with practical guidance for everyday faith and the free 7-Day Gratitude Journal from Olive and Verse."
 printable: /printables/growing-a-heart-of-gratitude.pdf
 printableTitle: "7-Day Gratitude Journal"
+product: 14-days-of-living-with-a-grateful-heart
 ---
 
 ## Begin with Scripture

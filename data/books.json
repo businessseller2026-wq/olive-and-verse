@@ -1,0 +1,1010 @@
+[
+ {
+  "slug": "28-days-through-acts",
+  "name": "28 Days Through Acts",
+  "series": "nt",
+  "order": 430,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "28-Day Guided Bible Study Journal",
+  "forWho": "For readers exploring the early church",
+  "summary": "Read a chapter a day and reflect on the Holy Spirit, witness, and the spread of the gospel.",
+  "pages": 64,
+  "price": 799,
+  "groupPrice": 2399,
+  "paperbackPrice": 999,
+  "image": "/images/books/28-days-through-acts.webp",
+  "file": "books/28-days-through-acts.pdf"
+ },
+ {
+  "slug": "12-days-in-galatians",
+  "name": "12 Days in Galatians",
+  "series": "nt",
+  "order": 470,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers exploring Christian freedom and life in the Spirit",
+  "summary": "Explore grace, freedom, and life in the Spirit through readings, reflection, and prayer.",
+  "pages": 36,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-galatians.webp",
+  "file": "books/12-days-in-galatians.pdf"
+ },
+ {
+  "slug": "12-days-in-ephesians",
+  "name": "12 Days in Ephesians",
+  "series": "nt",
+  "order": 480,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers studying unity and life in Christ",
+  "summary": "Explore grace, unity, and new life in Christ through readings, reflection, and prayer.",
+  "pages": 36,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-ephesians.webp",
+  "file": "books/12-days-in-ephesians.pdf"
+ },
+ {
+  "slug": "14-days-in-philippians",
+  "name": "14 Days in Philippians",
+  "series": "nt",
+  "order": 490,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "14-Day Guided Bible Study",
+  "forWho": "For readers seeking joy and humility in difficult circumstances",
+  "summary": "Explore joy, humility, and hope in Christ through readings, reflection, and prayer.",
+  "pages": 36,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/14-days-in-philippians.webp",
+  "file": "books/14-days-in-philippians.pdf"
+ },
+ {
+  "slug": "12-days-in-colossians",
+  "name": "12 Days in Colossians",
+  "series": "nt",
+  "order": 500,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers exploring what it means to be rooted in Christ",
+  "summary": "Explore who Christ is and how we live in him through readings, reflection, and prayer.",
+  "pages": 32,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-colossians.webp",
+  "file": "books/12-days-in-colossians.pdf"
+ },
+ {
+  "slug": "10-days-in-1-thessalonians",
+  "name": "10 Days in 1 Thessalonians",
+  "series": "nt",
+  "order": 510,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers seeking encouragement as they wait in hope",
+  "summary": "Explore faith, love, and enduring hope through readings, reflection, and prayer.",
+  "pages": 30,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-1-thessalonians.webp",
+  "file": "books/10-days-in-1-thessalonians.pdf"
+ },
+ {
+  "slug": "10-days-in-2-thessalonians",
+  "name": "10 Days in 2 Thessalonians",
+  "series": "nt",
+  "order": 520,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers seeking steadiness amid uncertainty",
+  "summary": "Explore endurance, discernment, and peace through readings, reflection, and prayer.",
+  "pages": 28,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-2-thessalonians.webp",
+  "file": "books/10-days-in-2-thessalonians.pdf"
+ },
+ {
+  "slug": "12-days-in-1-timothy",
+  "name": "12 Days in 1 Timothy",
+  "series": "nt",
+  "order": 530,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers studying how to care for a church community",
+  "summary": "Explore faithful leadership, prayer, and care through readings, reflection, and prayer.",
+  "pages": 36,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-1-timothy.webp",
+  "file": "books/12-days-in-1-timothy.pdf"
+ },
+ {
+  "slug": "10-days-in-2-timothy",
+  "name": "10 Days in 2 Timothy",
+  "series": "nt",
+  "order": 540,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers who want to share and sustain their faith",
+  "summary": "Explore courage, endurance, and passing on faith through readings, reflection, and prayer.",
+  "pages": 30,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-2-timothy.webp",
+  "file": "books/10-days-in-2-timothy.pdf"
+ },
+ {
+  "slug": "10-days-in-titus",
+  "name": "10 Days in Titus",
+  "series": "nt",
+  "order": 550,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers connecting grace with daily conduct",
+  "summary": "Explore grace, character, and good works through readings, reflection, and prayer.",
+  "pages": 28,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-titus.webp",
+  "file": "books/10-days-in-titus.pdf"
+ },
+ {
+  "slug": "8-days-in-philemon",
+  "name": "8 Days in Philemon",
+  "series": "nt",
+  "order": 560,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers studying reconciliation and Christian fellowship",
+  "summary": "Explore welcome, reconciliation, and responsibility through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-philemon.webp",
+  "file": "books/8-days-in-philemon.pdf"
+ },
+ {
+  "slug": "21-days-in-james",
+  "name": "21 Days in James",
+  "series": "nt",
+  "order": 580,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "21-Day Guided Bible Study",
+  "forWho": "For readers connecting faith with speech, choices, and actions",
+  "summary": "Explore putting faith into practice through readings, reflection, and prayer.",
+  "pages": 50,
+  "price": 699,
+  "groupPrice": 2099,
+  "paperbackPrice": 999,
+  "image": "/images/books/21-days-in-james.webp",
+  "file": "books/21-days-in-james.pdf"
+ },
+ {
+  "slug": "10-days-in-1-peter",
+  "name": "10 Days in 1 Peter",
+  "series": "nt",
+  "order": 590,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers seeking encouragement under pressure",
+  "summary": "Explore living hope and doing good under pressure through readings, reflection, and prayer.",
+  "pages": 30,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-1-peter.webp",
+  "file": "books/10-days-in-1-peter.pdf"
+ },
+ {
+  "slug": "10-days-in-2-peter",
+  "name": "10 Days in 2 Peter",
+  "series": "nt",
+  "order": 600,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers learning to recognize trustworthy teaching",
+  "summary": "Explore spiritual growth, discernment, and patient hope through readings, reflection, and prayer.",
+  "pages": 28,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-2-peter.webp",
+  "file": "books/10-days-in-2-peter.pdf"
+ },
+ {
+  "slug": "10-days-in-1-john",
+  "name": "10 Days in 1 John",
+  "series": "nt",
+  "order": 610,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers who want to connect faith with everyday love",
+  "summary": "Explore walking in the light and putting love into action through readings, reflection, and prayer.",
+  "pages": 30,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-1-john.webp",
+  "file": "books/10-days-in-1-john.pdf"
+ },
+ {
+  "slug": "8-days-in-2-and-3-john",
+  "name": "8 Days in 2 and 3 John",
+  "series": "nt",
+  "order": 620,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers practicing truth, love, and hospitality together",
+  "summary": "Explore truth, love, and hospitality through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-2-and-3-john.webp",
+  "file": "books/8-days-in-2-and-3-john.pdf"
+ },
+ {
+  "slug": "8-days-in-jude",
+  "name": "8 Days in Jude",
+  "series": "nt",
+  "order": 640,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers learning to combine discernment with mercy",
+  "summary": "Explore faith, discernment, and mercy through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-jude.webp",
+  "file": "books/8-days-in-jude.pdf"
+ },
+ {
+  "slug": "12-days-in-ruth",
+  "name": "12 Days in Ruth",
+  "series": "ot",
+  "order": 70,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers exploring faithfulness through loss and change",
+  "summary": "Explore loyalty, provision, and restoration through readings, reflection, and prayer.",
+  "pages": 32,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-ruth.webp",
+  "file": "books/12-days-in-ruth.pdf"
+ },
+ {
+  "slug": "10-days-in-ezra",
+  "name": "10 Days in Ezra",
+  "series": "ot",
+  "order": 140,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers studying renewal after a season of loss",
+  "summary": "Explore returning, rebuilding, and worship through readings, reflection, and prayer.",
+  "pages": 28,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-ezra.webp",
+  "file": "books/10-days-in-ezra.pdf"
+ },
+ {
+  "slug": "13-days-in-nehemiah",
+  "name": "13 Days in Nehemiah",
+  "series": "ot",
+  "order": 150,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "13-Day Guided Bible Study",
+  "forWho": "For readers studying prayer and leadership during rebuilding",
+  "summary": "Explore prayer, rebuilding, and shared responsibility through readings, reflection, and prayer.",
+  "pages": 36,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/13-days-in-nehemiah.webp",
+  "file": "books/13-days-in-nehemiah.pdf"
+ },
+ {
+  "slug": "10-days-in-esther",
+  "name": "10 Days in Esther",
+  "series": "ot",
+  "order": 160,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers reflecting on courage and responsibility",
+  "summary": "Explore courage and responsibility in uncertain circumstances through readings, reflection, and prayer.",
+  "pages": 30,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-esther.webp",
+  "file": "books/10-days-in-esther.pdf"
+ },
+ {
+  "slug": "31-days-in-proverbs",
+  "name": "31 Days in Proverbs",
+  "series": "ot",
+  "order": 190,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "31-Day Guided Bible Study Journal",
+  "forWho": "For readers seeking biblical wisdom for everyday life",
+  "summary": "Study one chapter each day with an overview, observation questions, and reflection prompts.",
+  "pages": 73,
+  "price": 799,
+  "groupPrice": 2399,
+  "paperbackPrice": 999,
+  "image": "/images/books/31-days-in-proverbs.webp",
+  "file": "books/31-days-in-proverbs.pdf"
+ },
+ {
+  "slug": "10-days-in-lamentations",
+  "name": "10 Days in Lamentations",
+  "series": "ot",
+  "order": 240,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers seeking words for grief and prayer",
+  "summary": "Explore grief, mercy, and honest prayer through readings, reflection, and prayer.",
+  "pages": 30,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-lamentations.webp",
+  "file": "books/10-days-in-lamentations.pdf"
+ },
+ {
+  "slug": "12-days-in-daniel-1-6",
+  "name": "12 Days in Daniel 1–6",
+  "series": "ot",
+  "order": 260,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers asking how to stay faithful under pressure",
+  "summary": "Explore faithful living under pressure through readings, reflection, and prayer.",
+  "pages": 36,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-daniel-1-6.webp",
+  "file": "books/12-days-in-daniel-1-6.pdf"
+ },
+ {
+  "slug": "12-days-in-daniel-7-12",
+  "name": "12 Days in Daniel 7–12",
+  "series": "ot",
+  "order": 261,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers approaching Daniel’s visions and prayers",
+  "summary": "Explore visions, prayer, and enduring hope through readings, reflection, and prayer.",
+  "pages": 36,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-daniel-7-12.webp",
+  "file": "books/12-days-in-daniel-7-12.pdf"
+ },
+ {
+  "slug": "14-days-in-hosea",
+  "name": "14 Days in Hosea",
+  "series": "ot",
+  "order": 270,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "14-Day Guided Bible Study",
+  "forWho": "For readers exploring repentance and God’s steadfast mercy",
+  "summary": "Explore faithfulness, mercy, and return through readings, reflection, and prayer.",
+  "pages": 38,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/14-days-in-hosea.webp",
+  "file": "books/14-days-in-hosea.pdf"
+ },
+ {
+  "slug": "8-days-in-joel",
+  "name": "8 Days in Joel",
+  "series": "ot",
+  "order": 280,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers exploring repentance, restoration, and hope",
+  "summary": "Explore lament, returning to God, and restoration through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-joel.webp",
+  "file": "books/8-days-in-joel.pdf"
+ },
+ {
+  "slug": "10-days-in-amos",
+  "name": "10 Days in Amos",
+  "series": "ot",
+  "order": 290,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers exploring how worship and justice connect",
+  "summary": "Explore justice, worship, and restoration through readings, reflection, and prayer.",
+  "pages": 30,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-amos.webp",
+  "file": "books/10-days-in-amos.pdf"
+ },
+ {
+  "slug": "8-days-in-obadiah",
+  "name": "8 Days in Obadiah",
+  "series": "ot",
+  "order": 300,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers reflecting on pride and responsibility toward others",
+  "summary": "Explore pride, responsibility, and restoration through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-obadiah.webp",
+  "file": "books/8-days-in-obadiah.pdf"
+ },
+ {
+  "slug": "12-days-in-jonah",
+  "name": "12 Days in Jonah",
+  "series": "ot",
+  "order": 310,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers reflecting on what it means to extend mercy",
+  "summary": "Explore calling, repentance, and mercy through readings, reflection, and prayer.",
+  "pages": 32,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-jonah.webp",
+  "file": "books/12-days-in-jonah.pdf"
+ },
+ {
+  "slug": "10-days-in-micah",
+  "name": "10 Days in Micah",
+  "series": "ot",
+  "order": 320,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers exploring what justice and mercy look like in practice",
+  "summary": "Explore justice, mercy, and hope through readings, reflection, and prayer.",
+  "pages": 28,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-micah.webp",
+  "file": "books/10-days-in-micah.pdf"
+ },
+ {
+  "slug": "8-days-in-nahum",
+  "name": "8 Days in Nahum",
+  "series": "ot",
+  "order": 330,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers wrestling with injustice and seeking refuge in God",
+  "summary": "Explore justice, refuge, and the fall of Nineveh through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-nahum.webp",
+  "file": "books/8-days-in-nahum.pdf"
+ },
+ {
+  "slug": "8-days-in-habakkuk",
+  "name": "8 Days in Habakkuk",
+  "series": "ot",
+  "order": 340,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers bringing hard questions about justice to God",
+  "summary": "Explore honest prayer, justice, and trust through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-habakkuk.webp",
+  "file": "books/8-days-in-habakkuk.pdf"
+ },
+ {
+  "slug": "8-days-in-zephaniah",
+  "name": "8 Days in Zephaniah",
+  "series": "ot",
+  "order": 350,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers exploring humility and hope in the prophets",
+  "summary": "Explore judgment, humility, and restoration through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-zephaniah.webp",
+  "file": "books/8-days-in-zephaniah.pdf"
+ },
+ {
+  "slug": "8-days-in-haggai",
+  "name": "8 Days in Haggai",
+  "series": "ot",
+  "order": 360,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers reflecting on worship and renewed priorities",
+  "summary": "Explore priorities, courage, and rebuilding through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-haggai.webp",
+  "file": "books/8-days-in-haggai.pdf"
+ },
+ {
+  "slug": "8-days-in-malachi",
+  "name": "8 Days in Malachi",
+  "series": "ot",
+  "order": 380,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers examining what faithful worship looks like",
+  "summary": "Explore worship, faithfulness, and hope through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-malachi.webp",
+  "file": "books/8-days-in-malachi.pdf"
+ },
+ {
+  "slug": "12-days-in-the-miracles-of-jesus",
+  "name": "12 Days in the Miracles of Jesus",
+  "series": "jesus",
+  "order": 0,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers exploring what Jesus’ miracles reveal about him",
+  "summary": "Explore Jesus’ miracles in Mark, Luke, and John through readings, reflection, and prayer.",
+  "pages": 34,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-the-miracles-of-jesus.webp",
+  "file": "books/12-days-in-the-miracles-of-jesus.pdf"
+ },
+ {
+  "slug": "12-days-in-the-parables-of-jesus",
+  "name": "12 Days in the Parables of Jesus",
+  "series": "jesus",
+  "order": 1,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers who want to understand Jesus’ parables in context",
+  "summary": "Explore stories Jesus told in Matthew and Luke through readings, reflection, and prayer.",
+  "pages": 34,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-the-parables-of-jesus.webp",
+  "file": "books/12-days-in-the-parables-of-jesus.pdf"
+ },
+ {
+  "slug": "14-days-in-the-parables-of-jesus",
+  "name": "14 Days in the Parables of Jesus",
+  "series": "jesus",
+  "order": 2,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "14-Day Guided Bible Study",
+  "forWho": "For readers exploring what Jesus’ stories teach",
+  "summary": "Study fourteen sessions on the parables with questions, practical responses, and prayer.",
+  "pages": 20,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/14-days-in-the-parables-of-jesus.webp",
+  "file": "books/14-days-in-the-parables-of-jesus.pdf"
+ },
+ {
+  "slug": "12-days-in-the-sermon-on-the-mount",
+  "name": "12 Days in the Sermon on the Mount",
+  "series": "jesus",
+  "order": 3,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "12-Day Guided Bible Study",
+  "forWho": "For readers exploring how Jesus’ teachings shape daily life",
+  "summary": "Explore Jesus’ teaching on life in God’s kingdom in Matthew 5–7 through readings, reflection, and prayer.",
+  "pages": 34,
+  "price": 499,
+  "groupPrice": 1499,
+  "paperbackPrice": 899,
+  "image": "/images/books/12-days-in-the-sermon-on-the-mount.webp",
+  "file": "books/12-days-in-the-sermon-on-the-mount.pdf"
+ },
+ {
+  "slug": "8-days-in-the-i-am-sayings-of-jesus",
+  "name": "8 Days in the I Am Sayings of Jesus",
+  "series": "jesus",
+  "order": 4,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers exploring how Jesus describes himself",
+  "summary": "Explore Jesus’ “I am” sayings in the Gospel of John through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-the-i-am-sayings-of-jesus.webp",
+  "file": "books/8-days-in-the-i-am-sayings-of-jesus.pdf"
+ },
+ {
+  "slug": "10-days-in-the-fruit-of-the-spirit",
+  "name": "10 Days in the Fruit of the Spirit",
+  "series": "topical",
+  "order": 0,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "10-Day Guided Bible Study",
+  "forWho": "For readers connecting faith with daily habits",
+  "summary": "Explore Galatians 5 and the nine qualities Paul calls the fruit of the Spirit.",
+  "pages": 16,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/10-days-in-the-fruit-of-the-spirit.webp",
+  "file": "books/10-days-in-the-fruit-of-the-spirit.pdf"
+ },
+ {
+  "slug": "14-days-of-living-with-a-grateful-heart",
+  "name": "14 Days of Living with a Grateful Heart",
+  "series": "topical",
+  "order": 1,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "14-Day Guided Bible Study",
+  "forWho": "For readers building a habit of gratitude",
+  "summary": "Explore thankfulness, contentment, and joy through Scripture and guided reflection.",
+  "pages": 20,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/14-days-of-living-with-a-grateful-heart.webp",
+  "file": "books/14-days-of-living-with-a-grateful-heart.pdf"
+ },
+ {
+  "slug": "14-days-of-walking-by-faith",
+  "name": "14 Days of Walking by Faith",
+  "series": "topical",
+  "order": 2,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "14-Day Guided Bible Study",
+  "forWho": "For readers facing uncertainty, waiting, or change",
+  "summary": "Reflect on what it means to trust God and take faithful steps in uncertain seasons.",
+  "pages": 20,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/14-days-of-walking-by-faith.webp",
+  "file": "books/14-days-of-walking-by-faith.pdf"
+ },
+ {
+  "slug": "8-days-in-biblical-prayers",
+  "name": "8 Days in Biblical Prayers",
+  "series": "topical",
+  "order": 3,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "8-Day Guided Bible Study",
+  "forWho": "For readers looking to learn from the prayers of Scripture",
+  "summary": "Explore examples of prayer across Scripture through readings, reflection, and prayer.",
+  "pages": 24,
+  "price": 399,
+  "groupPrice": 1199,
+  "paperbackPrice": 899,
+  "image": "/images/books/8-days-in-biblical-prayers.webp",
+  "file": "books/8-days-in-biblical-prayers.pdf"
+ },
+ {
+  "slug": "trusting-god-through-difficult-times",
+  "name": "Trusting God Through Difficult Times",
+  "series": "topical",
+  "order": 4,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "21-Day Guided Bible Study",
+  "forWho": "For readers navigating a difficult season",
+  "summary": "Make room for honest reflection, prayer, and patient hope with guided Scripture readings.",
+  "pages": 51,
+  "price": 699,
+  "groupPrice": 2099,
+  "paperbackPrice": 999,
+  "image": "/images/books/trusting-god-through-difficult-times.webp",
+  "file": "books/trusting-god-through-difficult-times.pdf"
+ },
+ {
+  "slug": "soap-bible-study-journal",
+  "name": "SOAP Bible Study Journal",
+  "series": "journals",
+  "order": 0,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "90-Day Guided Journal",
+  "forWho": "For readers who like a simple daily study structure",
+  "summary": "Work through Scripture, Observation, Application, and Prayer with daily readings and space to write.",
+  "pages": 108,
+  "price": 999,
+  "groupPrice": 2999,
+  "paperbackPrice": 1199,
+  "image": "/images/books/soap-bible-study-journal.webp",
+  "file": "books/soap-bible-study-journal.pdf"
+ },
+ {
+  "slug": "30-days-of-prayer",
+  "name": "30 Days of Prayer",
+  "series": "journals",
+  "order": 1,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "Guided Prayer & Scripture Journal",
+  "forWho": "For anyone building a daily prayer practice",
+  "summary": "Use Scripture readings and reflection prompts to guide prayers in your own words.",
+  "pages": 69,
+  "price": 799,
+  "groupPrice": 2399,
+  "paperbackPrice": 999,
+  "image": "/images/books/30-days-of-prayer.webp",
+  "file": "books/30-days-of-prayer.pdf"
+ },
+ {
+  "slug": "praying-through-the-psalms",
+  "name": "Praying Through the Psalms",
+  "series": "journals",
+  "order": 2,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "30-Day Guided Bible Study",
+  "forWho": "For readers looking to pray with the Psalms",
+  "summary": "Read, reflect, and journal prayers of praise, lament, confession, gratitude, and request.",
+  "pages": 71,
+  "price": 799,
+  "groupPrice": 2399,
+  "paperbackPrice": 999,
+  "image": "/images/books/praying-through-the-psalms.webp",
+  "file": "books/praying-through-the-psalms.pdf"
+ },
+ {
+  "slug": "30-days-of-scripture-writing",
+  "name": "30 Days of Scripture Writing",
+  "series": "journals",
+  "order": 3,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "Scripture Writing & Reflection Journal",
+  "forWho": "For readers who want to slow down with Scripture",
+  "summary": "Copy a portion of Scripture by hand, consider its context, and record a faithful response.",
+  "pages": 70,
+  "price": 799,
+  "groupPrice": 2399,
+  "paperbackPrice": 999,
+  "image": "/images/books/30-days-of-scripture-writing.webp",
+  "file": "books/30-days-of-scripture-writing.pdf"
+ },
+ {
+  "slug": "bible-journaling-starter-workbook",
+  "name": "Bible Journaling Starter Workbook",
+  "series": "journals",
+  "order": 4,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "30 Days of Guided Scripture Practice",
+  "forWho": "For beginners new to Bible journaling",
+  "summary": "Practice reading in context, reflecting on a passage, and responding in writing and prayer.",
+  "pages": 67,
+  "price": 799,
+  "groupPrice": 2399,
+  "paperbackPrice": 999,
+  "image": "/images/books/bible-journaling-starter-workbook.webp",
+  "file": "books/bible-journaling-starter-workbook.pdf"
+ },
+ {
+  "slug": "bible-verse-mapping-workbook",
+  "name": "Bible Verse Mapping Workbook",
+  "series": "journals",
+  "order": 5,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "30-Passage Guided Workbook",
+  "forWho": "For readers learning to study a passage in context",
+  "summary": "Trace key words and connections, summarize the main point, and write a thoughtful response.",
+  "pages": 68,
+  "price": 799,
+  "groupPrice": 2399,
+  "paperbackPrice": 999,
+  "image": "/images/books/bible-verse-mapping-workbook.webp",
+  "file": "books/bible-verse-mapping-workbook.pdf"
+ },
+ {
+  "slug": "bible-study-planner-and-binder",
+  "name": "Bible Study Planner & Binder",
+  "series": "journals",
+  "order": 6,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "Undated 12-Month Planner",
+  "forWho": "For personal study and small-group planning",
+  "summary": "Organize monthly readings, weekly reflections, study notes, prayer requests, and sermon notes.",
+  "pages": 131,
+  "price": 1199,
+  "groupPrice": 3599,
+  "paperbackPrice": 1299,
+  "image": "/images/books/bible-study-planner-and-binder.webp",
+  "file": "books/bible-study-planner-and-binder.pdf"
+ },
+ {
+  "slug": "how-to-lead-a-small-group-bible-study",
+  "name": "How to Lead a Small Group Bible Study",
+  "series": "journals",
+  "order": 7,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "Practical Leader’s Guide & Workbook",
+  "forWho": "For new and returning Bible study leaders",
+  "summary": "Prepare discussions with eight leadership lessons, reusable templates, and an eight-session Philippians study.",
+  "pages": 50,
+  "price": 699,
+  "groupPrice": 2099,
+  "paperbackPrice": 999,
+  "image": "/images/books/how-to-lead-a-small-group-bible-study.webp",
+  "file": "books/how-to-lead-a-small-group-bible-study.pdf"
+ },
+ {
+  "slug": "women-of-the-bible",
+  "name": "Women of the Bible",
+  "series": "people",
+  "order": 0,
+  "audience": [
+   "Women"
+  ],
+  "kicker": "12-Week Guided Bible Study",
+  "forWho": "For readers exploring women’s stories in Scripture",
+  "summary": "Study women across the Bible through weekly readings, reflection, application, and prayer.",
+  "pages": 44,
+  "price": 699,
+  "groupPrice": 2099,
+  "paperbackPrice": 999,
+  "image": "/images/books/women-of-the-bible.webp",
+  "file": "books/women-of-the-bible.pdf"
+ },
+ {
+  "slug": "men-of-faith",
+  "name": "Men of Faith",
+  "series": "people",
+  "order": 1,
+  "audience": [
+   "Men"
+  ],
+  "kicker": "12-Week Guided Bible Study",
+  "forWho": "For men studying on their own or with a group",
+  "summary": "Explore courage, character, leadership, and trust through the lives of twelve men in Scripture.",
+  "pages": 54,
+  "price": 699,
+  "groupPrice": 2099,
+  "paperbackPrice": 999,
+  "image": "/images/books/men-of-faith.webp",
+  "file": "books/men-of-faith.pdf"
+ }
+]
