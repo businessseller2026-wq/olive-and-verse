@@ -7,6 +7,8 @@ excerpt: "Explore Hebrews 10:19–25 with practical guidance for everyday faith 
 printable: /printables/how-to-start-a-small-group-bible-study.pdf
 printableTitle: "Small Group Starter Kit"
 product: how-to-lead-a-small-group-bible-study
+image: /images/blog/how-to-start-a-small-group-bible-study.webp
+printablePreview: /images/free/how-to-start-a-small-group-bible-study.webp
 ---
 
 ## Begin with Scripture

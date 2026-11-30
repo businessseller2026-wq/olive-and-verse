@@ -6,6 +6,8 @@ category: Bible Study
 excerpt: "Explore Luke 24:13–35 with practical guidance for everyday faith and the free 7-Day Beginner Bible Study from Olive and Verse."
 printable: /printables/how-to-start-reading-the-bible.pdf
 printableTitle: "7-Day Beginner Bible Study"
+image: /images/blog/how-to-start-reading-the-bible.webp
+printablePreview: /images/free/how-to-start-reading-the-bible.webp
 ---
 
 ## Begin with Scripture

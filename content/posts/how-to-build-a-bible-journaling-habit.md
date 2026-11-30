@@ -7,6 +7,8 @@ excerpt: "Explore Psalm 1 with practical guidance for everyday faith and the fre
 printable: /printables/how-to-build-a-bible-journaling-habit.pdf
 printableTitle: "Scripture Journaling Starter Pages"
 product: bible-journaling-starter-workbook
+image: /images/blog/how-to-build-a-bible-journaling-habit.webp
+printablePreview: /images/free/how-to-build-a-bible-journaling-habit.webp
 ---
 
 ## Begin with Scripture

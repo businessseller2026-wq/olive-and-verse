@@ -7,6 +7,8 @@ excerpt: "Explore Psalm 42 with practical guidance for everyday faith and the fr
 printable: /printables/praying-through-the-psalms.pdf
 printableTitle: "Psalms Prayer Reflection Pages"
 product: praying-through-the-psalms
+image: /images/blog/praying-through-the-psalms.webp
+printablePreview: /images/free/praying-through-the-psalms.webp
 ---
 
 ## Begin with Scripture

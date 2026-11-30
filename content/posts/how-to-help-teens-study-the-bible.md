@@ -6,6 +6,8 @@ category: Family Faith
 excerpt: "Explore 1 Timothy 4:12–16 with practical guidance for everyday faith and the free Teen Scripture Reflection Journal from Olive and Verse."
 printable: /printables/how-to-help-teens-study-the-bible.pdf
 printableTitle: "Teen Scripture Reflection Journal"
+image: /images/blog/how-to-help-teens-study-the-bible.webp
+printablePreview: /images/free/how-to-help-teens-study-the-bible.webp
 ---
 
 ## Begin with Scripture

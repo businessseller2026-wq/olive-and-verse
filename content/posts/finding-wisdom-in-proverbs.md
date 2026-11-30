@@ -7,6 +7,8 @@ excerpt: "Explore Proverbs 3:1–12 with practical guidance for everyday faith a
 printable: /printables/finding-wisdom-in-proverbs.pdf
 printableTitle: "7-Day Proverbs Reading Guide"
 product: 31-days-in-proverbs
+image: /images/blog/finding-wisdom-in-proverbs.webp
+printablePreview: /images/free/finding-wisdom-in-proverbs.webp
 ---
 
 ## Begin with Scripture

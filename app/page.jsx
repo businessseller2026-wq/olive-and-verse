@@ -24,7 +24,7 @@ export default function Home() {
           </p>
           <div className="row" style={{ justifyContent: 'center', marginTop: 6 }}>
             <Link href="/shop" className="btn btn-gold">Shop printables</Link>
-            <Link href="/books" className="btn btn-outline-light">Browse journals</Link>
+            <Link href="/free" className="btn btn-outline-light">Free printables</Link>
           </div>
         </div>
       </section>
@@ -43,18 +43,24 @@ export default function Home() {
             <p className="eyebrow">The shop</p>
             <h2 className="h-md">Find what you need</h2>
           </div>
-          <div className="grid cols-auto-280" style={{ gap: 28 }}>
+          <div className="grid" style={{ gap: 24, gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))' }}>
             <Link href="/shop" className="card">
               <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#5E6140" strokeWidth="1.4" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" /><path d="M14 3v5h5" /><path d="M10 13h6M10 17h6" /></svg>
-              <h3 className="h-sm">Printables &amp; PNGs</h3>
+              <h3 className="h-sm">Shop printable studies</h3>
               <p className="muted">Instant-download Bible studies, journals and workbooks to print at home. US Letter size.</p>
-              <span style={{ fontWeight: 600, color: 'var(--green)' }}>Shop downloads →</span>
+              <span style={{ fontWeight: 600, color: 'var(--green)' }}>Shop all studies →</span>
             </Link>
             <Link href="/books" className="card">
               <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#5E6140" strokeWidth="1.4" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4z" /><path d="M20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z" /></svg>
-              <h3 className="h-sm">Journals &amp; Books</h3>
-              <p className="muted">Printed paperbacks, sold and shipped by Amazon.</p>
-              <span style={{ fontWeight: 600, color: 'var(--green)' }}>See the books →</span>
+              <h3 className="h-sm">Browse by series</h3>
+              <p className="muted">New and Old Testament studies, the teaching of Jesus, topical studies and journals.</p>
+              <span style={{ fontWeight: 600, color: 'var(--green)' }}>See every series →</span>
+            </Link>
+            <Link href="/free" className="card">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#5E6140" strokeWidth="1.4" aria-hidden="true"><path d="M12 3v12" /><path d="M7 10l5 5 5-5" /><path d="M5 21h14" /></svg>
+              <h3 className="h-sm">Free printables</h3>
+              <p className="muted">Fifteen free worksheets that go with our blog posts. Sign up once to get them all.</p>
+              <span style={{ fontWeight: 600, color: 'var(--green)' }}>Get the free printables →</span>
             </Link>
             <div className="card dashed">
               <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#5E6140" strokeWidth="1.4" aria-hidden="true"><path d="M5 8h11v8a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z" /><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16" /></svg>
@@ -73,7 +79,7 @@ export default function Home() {
               <p className="eyebrow">Bible studies</p>
               <h2 className="h-md">Featured studies</h2>
             </div>
-            <Link href="/books" style={{ fontWeight: 600 }}>View all books →</Link>
+            <Link href="/shop" style={{ fontWeight: 600 }}>Shop all studies →</Link>
           </div>
           <div className="grid cols-auto-240" style={{ gap: 28 }}>
             {featured.map((t) => (
@@ -82,12 +88,8 @@ export default function Home() {
                 <h3 style={{ fontSize: 20 }}>{t.name}</h3>
                 <p className="muted" style={{ fontSize: 15 }}>{t.forWho}</p>
                 <div className="row" style={{ gap: 10 }}>
-                  {t.amazonUrl ? (
-                    <a href={t.amazonUrl} className="btn btn-green btn-sm" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
-                  ) : (
-                    <span className="btn btn-green btn-sm disabled">Amazon link soon</span>
-                  )}
-                  <Link href={`/shop/${t.slug}`} className="btn btn-outline btn-sm">Printable version</Link>
+                  <span style={{ fontWeight: 600 }}>{t.price != null ? `$${(t.price / 100).toFixed(2)}` : ''}</span>
+                  <Link href={`/shop/${t.slug}`} className="btn btn-green btn-sm">View the printable</Link>
                 </div>
               </article>
             ))}
@@ -108,7 +110,7 @@ export default function Home() {
             <div className="grid cols-auto-300">
               {posts.map((p) => (
                 <Link key={p.slug} href={`/blog/${p.slug}`} className="post-card">
-                  <div className="img-ph" style={{ aspectRatio: '3 / 2' }}>{p.image ? <img src={p.image} alt="" /> : 'Olive and Verse'}</div>
+                  <div className="img-ph" style={{ aspectRatio: '1200 / 630' }}>{p.image ? <img src={p.image} alt="" loading="lazy" /> : 'Olive and Verse'}</div>
                   <p className="eyebrow" style={{ fontSize: 12 }}>{p.category}</p>
                   <h3 style={{ fontSize: 24, lineHeight: 1.3 }}>{p.title}</h3>
                   <p className="small">{formatDate(p.date)}</p>

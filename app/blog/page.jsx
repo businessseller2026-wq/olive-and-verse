@@ -53,7 +53,7 @@ export default async function BlogIndex({ searchParams }) {
         <section>
           <div className="wrap" style={{ paddingTop: 64, paddingBottom: 32 }}>
             <Link href={`/blog/${featured.slug}`} className="post-card grid cols-auto-340" style={{ display: 'grid', gap: 40, alignItems: 'center' }}>
-              <div className="img-ph" style={{ aspectRatio: '3 / 2' }}>
+              <div className="img-ph" style={{ aspectRatio: '1200 / 630' }}>
                 {featured.image ? <img src={featured.image} alt="" /> : <img src="/images/wreath.webp" alt="" style={{ width: 160, height: 155, objectFit: 'contain' }} />}
               </div>
               <div className="stack">
@@ -76,7 +76,7 @@ export default async function BlogIndex({ searchParams }) {
           <div className="grid cols-auto-300" style={{ gap: '40px 32px' }}>
             {shown.map((p) => (
               <Link key={p.slug} href={`/blog/${p.slug}`} className="post-card">
-                <div className="img-ph" style={{ aspectRatio: '3 / 2' }}>{p.image ? <img src={p.image} alt="" /> : 'Olive and Verse'}</div>
+                <div className="img-ph" style={{ aspectRatio: '1200 / 630' }}>{p.image ? <img src={p.image} alt="" loading="lazy" /> : 'Olive and Verse'}</div>
                 <p className="eyebrow" style={{ fontSize: 12 }}>{p.category}</p>
                 <h3 style={{ fontSize: 24, lineHeight: 1.3 }}>{p.title}</h3>
                 <p className="muted" style={{ fontSize: 15 }}>{p.excerpt}</p>

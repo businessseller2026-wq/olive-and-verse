@@ -1,13 +1,14 @@
 import Link from 'next/link';
 import { PageBanner, Cover } from '@/components/bits';
 import { SERIES, VISIBLE_TITLES as TITLES } from '@/data/products';
+import { formatPrice } from '@/lib/site';
 
-export const metadata = { title: 'Journals & Books', description: 'Bible studies, journals and workbooks as 6 × 9 paperbacks on Amazon and as printables.' };
+export const metadata = { title: 'Browse by series', description: 'Olive and Verse Bible studies, journals and workbooks, grouped by series.' };
 
 export default function Books() {
   return (
     <>
-      <PageBanner crumb="Books" title="Journals & Books" sub="Every study comes as a 6 × 9 paperback on Amazon and as a printable you can download here." />
+      <PageBanner crumb="Books" title="Browse by series" sub="Every Olive and Verse study, grouped by series. Each one is a printable you can download today." />
       <section>
         <div className="wrap" style={{ paddingTop: 24 }}>
           <nav aria-label="Jump to series" className="row" style={{ gap: 10, padding: '16px 0', borderBottom: '1px solid var(--line)' }}>
@@ -16,30 +17,22 @@ export default function Books() {
         </div>
         <div className="wrap stack" style={{ paddingTop: 32, paddingBottom: 88, gap: 56 }}>
           {SERIES.map((s) => {
-            const books = TITLES.filter((t) => t.series === s.id && t.paperback);
+            const books = TITLES.filter((t) => t.series === s.id);
             if (!books.length) return null;
             return (
               <div key={s.id} id={s.id} className="stack" style={{ gap: 22, scrollMarginTop: 90 }}>
                 <div className="stack" style={{ gap: 6 }}>
                   <h2 style={{ fontSize: 34 }}>{s.name}</h2>
-                  <p className="muted">{s.desc}</p>
+                  <p className="muted">{s.desc} {books.length} {books.length === 1 ? 'study' : 'studies'}.</p>
                 </div>
-                <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 24 }}>
+                <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(190px, 1fr))', gap: '32px 24px' }}>
                   {books.map((b) => (
-                    <article key={b.slug} className="card row" style={{ padding: 20, gap: 18, alignItems: 'flex-start', flexWrap: 'nowrap' }}>
-                      <Cover name={b.name} image={b.image} size="sm" />
-                      <div className="stack" style={{ gap: 10, minWidth: 0 }}>
-                        <h3 style={{ fontSize: 19, lineHeight: 1.3 }}>{b.name}</h3>
-                        <div className="row" style={{ gap: 8 }}>
-                          {b.amazonUrl ? (
-                            <a href={b.amazonUrl} target="_blank" rel="noopener noreferrer" className="btn btn-green btn-sm" style={{ fontSize: 13, padding: '0 14px' }}>Buy on Amazon</a>
-                          ) : (
-                            <span className="btn btn-green btn-sm disabled" style={{ fontSize: 13, padding: '0 14px' }}>Amazon soon</span>
-                          )}
-                          {b.printable && <Link href={`/shop/${b.slug}`} className="btn btn-outline btn-sm" style={{ fontSize: 13, padding: '0 14px' }}>Printable</Link>}
-                        </div>
-                      </div>
-                    </article>
+                    <Link key={b.slug} href={`/shop/${b.slug}`} className="post-card" style={{ gap: 10 }}>
+                      <Cover name={b.name} image={b.image} />
+                      <h3 style={{ fontSize: 18, lineHeight: 1.3 }}>{b.name}</h3>
+                      <p className="small">{b.kicker}</p>
+                      <p style={{ fontWeight: 600 }}>{formatPrice(b.price) || 'Price coming soon'}</p>
+                    </Link>
                   ))}
                 </div>
               </div>
