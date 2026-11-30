@@ -10,22 +10,28 @@ printableTitle: "7-Day Beginner Bible Study"
 
 ## Begin with Scripture
 
-Two discouraged disciples encounter Jesus on the road to Emmaus. He helps them understand the Scriptures in light of his suffering and glory, showing that individual passages belong to a larger story. Read Luke 24:13–35 in your preferred Bible translation before continuing. Notice who is speaking, who is listening and what happens around the passage. You do not need to arrive with a polished answer.
+Two discouraged disciples encounter Jesus on the road to Emmaus. He helps them understand the Scriptures in light of his suffering and glory, showing that individual passages belong to a larger story. Read Luke 24:13–35 slowly, all the way through. Watch how the two travellers move from confusion to recognition, and notice where on the walk that change begins.
+
+> And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?
+>
+> They said to one another, “Weren’t our hearts burning within us while he spoke to us along the way, and while he opened the Scriptures to us?”
+>
+> Luke 24:32 · KJV & WEB
 
 ## Bring the passage into everyday life
 
-Begin with a short Gospel passage. Identify the people, events and main idea before looking for a personal lesson. A useful response begins with what the text actually says, not with a conclusion we have already decided to find. If a phrase is difficult, read the surrounding paragraphs and write down what remains unclear.
+Begin with a short Gospel passage. Identify the people, events and main idea before looking for a personal lesson. On the Emmaus road, Jesus starts with Scriptures the disciples already knew and shows how they fit together. A new reader can work the same way: one short passage at a time, asking how it connects to the larger story.
 
-Ask yourself: What changes in the disciples’ understanding as Jesus speaks? Give yourself time to answer using details from the passage. Then consider how your answer might shape an ordinary conversation, decision or habit this week.
+Ask yourself: What changes in the disciples’ understanding as Jesus speaks? Look for the moment their hearts begin to burn, then notice what they do next. They walk back to Jerusalem that same night to tell the others.
 
 ## Read a second passage
 
-Turn to Mark 1:14–20. What does Jesus invite the fishermen to do? Write a short answer and compare the two readings. Notice their different settings and purposes rather than assuming every detail means the same thing. What shared insight can you responsibly carry into your own circumstances?
+Turn to Mark 1:14–20. What does Jesus invite the fishermen to do? Both passages show people meeting Jesus in the middle of ordinary life: one pair on a road, the other at their nets. Write down one way each passage shows Jesus taking the first step.
 
 ## Make a small plan
 
-Set aside ten minutes today. Read, record an observation, reflect on its meaning, choose one realistic action and pray. Return tomorrow to review what happened. If your plan was too ambitious, adjust it rather than abandoning it. Spiritual growth is not measured by completing a perfect checklist.
+Choose one Gospel and read one short section a day this week. Mark is a good place to start because it is the shortest. Before you begin, write down which section you will read. Afterwards, note one person, one event and one question. If you miss a day, pick up where you stopped instead of starting over.
 
 ## A prayer to begin
 
-Lord, help me listen carefully to your Word. Give me humility to recognize what I do not understand, wisdom to respond faithfully and love for the people around me. Guide my next step today. Amen.
+Lord Jesus, open the Scriptures to me the way you opened them on the road to Emmaus. When I do not understand, help me keep reading. Let my heart be warmed by your Word, and give me the courage to share what I find. Amen.
