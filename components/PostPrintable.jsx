@@ -35,7 +35,7 @@ export default function PostPrintable({ title, url, slug }) {
         ) : (
           <div className="stack" style={{ gap: 8 }}>
             <SignupForm source={`post-${slug}`} printable={url} onSuccess={onSuccess} buttonLabel="Get the free printable" />
-            <p style={{ color: '#E8E0D0', fontSize: 14 }}>Join the Olive and Verse email list. Unsubscribe any time.</p>
+            <p style={{ color: '#E8E0D0', fontSize: 14 }}>Already on the list? Enter your email again to get this printable.<br />New here? You&apos;ll join the Olive and Verse email list. Unsubscribe any time.</p>
           </div>
         )}
       </div>
