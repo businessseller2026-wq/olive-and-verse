@@ -33,7 +33,10 @@ export default function FreeLibrary({ items }) {
               <p className="muted">Your free printables are below, and we&apos;ve emailed you the links too.</p>
             </div>
           ) : (
-            <SignupForm variant="full" source="free-page" onSuccess={onSuccess} buttonLabel="Unlock the free library" />
+            <div className="stack" style={{ gap: 8 }}>
+              <SignupForm variant="full" source="free-page" onSuccess={onSuccess} buttonLabel="Unlock the free library" />
+              <p className="small">Already on the list? Enter your email again to unlock the library on this device.</p>
+            </div>
           )}
         </div>
       </section>
