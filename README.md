@@ -30,3 +30,10 @@ Buyers get download buttons on the thank-you page and in their email. Each click
 4. Resend: verify the oliveandverse.com domain.
 
 Scripture rule: KJV plus a World English Bible (British Edition) line only. No copyrighted translations.
+
+## Emails
+
+- Welcome series: `content/emails/welcome/day-2.md` and `day-5.md` (sent 2 and 5 days after sign-up).
+- Weekly verse email: `content/emails/weekly/YYYY-MM-DD.md`, sent that Sunday at 6 a.m. Central (12:00 UTC) by the daily job in `vercel.json`.
+- Preview any email at `/email-preview/welcome/day-2` or `/email-preview/weekly/2026-12-06`.
+- Needs the `CRON_SECRET` setting in Vercel and `supabase/migrations/002_emails.sql` run once.
