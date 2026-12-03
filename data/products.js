@@ -42,11 +42,6 @@ export const TITLES = [
       files: { personal: [b.file], group: [b.file] },
     })
   ),
-  // Hidden $1 item for testing checkout. Not shown in the shop, books or sitemap.
-  // Delete this entry once you switch Stripe to live mode.
-  title({ slug: 'test-checkout', name: 'Test Checkout Item', series: 'topical', audience: ['Everyone'], hidden: true, paperback: false,
-    price: 100, groupPrice: 200, summary: 'Hidden test item for checking checkout and downloads.', inside: 'One test PDF.',
-    files: { personal: ['test/test-download.pdf'], group: ['test/test-download.pdf'] } }),
 ];
 
 export const FEATURED_TITLES = FEATURED.map((s) => TITLES.find((t) => t.slug === s)).filter(Boolean);
