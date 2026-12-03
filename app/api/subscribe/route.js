@@ -21,7 +21,13 @@ export async function POST(req) {
 
   const db = supabaseAdmin();
   if (db) {
-    await db.from('subscribers').upsert({ email, name: name || null, newsletter, source }, { onConflict: 'email' }).then(() => {}, () => {});
+    // New subscribers start the welcome series at step 1 (this email). Existing ones keep their place.
+    const { data: existing } = await db.from('subscribers').select('id,newsletter').eq('email', email).maybeSingle();
+    if (existing) {
+      if (newsletter && !existing.newsletter) await db.from('subscribers').update({ newsletter: true, unsubscribed_at: null }).eq('id', existing.id);
+    } else {
+      await db.from('subscribers').insert({ email, name: name || null, newsletter, source, welcome_step: 1 }).then(() => {}, () => {});
+    }
   }
   try {
     await addContact({ email, name, newsletter });
