@@ -1286,5 +1286,28 @@
    "/images/books/previews/men-of-faith-2.webp",
    "/images/books/previews/men-of-faith-3.webp"
   ]
+ },
+ {
+  "slug": "40-days-to-the-cross",
+  "name": "40 Days to the Cross",
+  "series": "journals",
+  "order": 8,
+  "audience": [
+   "Everyone"
+  ],
+  "kicker": "40-Day Lent Bible Study Journal",
+  "forWho": "For readers who want to walk with Jesus from Ash Wednesday to Easter",
+  "summary": "Daily readings, reflection and prayer for the forty days of Lent, with rest pages for each Sunday and a page for Easter morning.",
+  "pages": 105,
+  "price": 899,
+  "groupPrice": 2699,
+  "paperbackPrice": 1199,
+  "image": "/images/books/40-days-to-the-cross.webp",
+  "file": "books/40-days-to-the-cross.pdf",
+  "previews": [
+   "/images/books/previews/40-days-to-the-cross-1.webp",
+   "/images/books/previews/40-days-to-the-cross-2.webp",
+   "/images/books/previews/40-days-to-the-cross-3.webp"
+  ]
  }
 ]
